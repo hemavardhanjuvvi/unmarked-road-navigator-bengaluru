@@ -13,11 +13,48 @@ Created by **Hemavardhan** ([@hemavardhanjuvvi](https://github.com/hemavardhanju
 
 Free, nothing to install. Use Chrome on a computer; it has not been tested elsewhere. The first load is over 100 MB and can take a few minutes. Press M to switch between driving yourself and automatic.
 
-### ▶ Play the full-map version
+### ▶ Play every other version
 
-**[Drive seven whole areas of Bengaluru](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/game/)**, with connected streets. Pick any start and end on the map and let the car drive there, or race it yourself. The graphics are simpler than in the Unreal game, and it loads in seconds.
+**[Full-map Bengaluru](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/game/)** has seven whole areas with connected streets. Pick any start and end on the map and let the car drive there, or race it yourself. The graphics are simpler, and it loads in seconds.
 
-Also playable: **[the simulation](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/)** and **[every earlier version](versions/README.md)**.
+**The full-map game, from first to latest**
+
+1. [First 3D game: central Bengaluru](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/3-first-3d-game/game/)
+2. [Real photo surfaces, and automatic gives way to ambulances](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/02-photo-surfaces/game/)
+3. [Driver's seat view and evening light](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/03-drivers-seat/game/)
+4. [Streets rebuilt, with speed breakers and the metro line](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/04-streets-rebuilt/game/)
+5. [Majestic and KR Market added](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/05-majestic/game/)
+6. [Indiranagar, first try](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/06-indiranagar-first/game/)
+7. [Indiranagar finished](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/07-indiranagar/game/)
+8. [Cleaner screen](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/08-cleaner-screen/game/)
+9. [Car mirrors fixed](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/09-mirrors/game/)
+10. [Koramangala added](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/10-koramangala/game/)
+11. [Jayanagar and the Green Line added](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/11-jayanagar/game/)
+12. [Malleshwaram and Whitefield added: all seven areas (current)](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/game/)
+
+**The simulation, from first to latest**
+
+1. [First simulation](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/1-first-simulation/)
+2. [Cow collisions fixed](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/02-cow-fixes-and-tests/)
+3. [New layout and top view](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/03-layout-and-counting/)
+4. [Car gets itself out of standoffs](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/04-standoffs/)
+5. [Tough cases fixed](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/05-tough-cases/)
+6. [Reacts earlier to cut-ins and running cattle](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/06-cut-ins-and-cattle/)
+7. [Trained driver added](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/07-trained-driver/)
+8. [Gentler around hidden potholes (current)](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/)
+
+**Other versions, to look at or download**
+
+- [First Unreal project: MG Road](versions/4-first-unreal/project/)
+- [First Unreal pictures](versions/4-first-unreal/)
+- [Unreal pictures on the way to the final look](versions/4-first-unreal/progress/)
+- [First car: a small electric SUV](versions/2-first-car/README.md)
+- [Model Y, first shape](versions/2-first-car/model-y-first-shape/)
+- [Model Y, before the last fix](versions/2-first-car/model-y-before-plate-fix/)
+- [Model Y, finished](cad/README.md)
+- [Braking experiment that did not work](versions/5-braking-experiment.patch)
+
+Dates and files for each are in [the table of versions](versions/README.md).
 
 **Read [the full story](docs/STORY.md)**: why it started, the research, what worked, what failed, and every version on the way.
 

@@ -31,7 +31,7 @@ The same planner has also been tried on real dashcam video:
 
 ![The system reading a real street in Bengaluru](docs/images/road.webp)
 
-*Green is the path it would take, orange the road edges, white where others may go. The car in the video was driven by a person. Footage: [Bengaluru Driving Dataset](https://huggingface.co/datasets/AdityaNG/BengaluruDrivingDatasetRaw) (MIT).*
+*Green is the path it would take, orange the road edges, white where others may go. The car in the video was driven by a person. Footage: [Bengaluru Driving Dataset](https://huggingface.co/datasets/AdityaNG/BengaluruDrivingDatasetRaw) (MIT).* **[Watch the videos](connect/README.md#videos)**
 
 | Look at | What it is |
 |---|---|

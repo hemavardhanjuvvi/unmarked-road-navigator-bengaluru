@@ -10,6 +10,19 @@ planner would take. No lane markings are used.
 
 Green: planned path. Orange: road edges. White: where others may go. Right: the same moment from above.
 
+## Videos
+
+Faces and vehicles were blurred by a program before upload, so some road signs and posters are blurred too.
+
+| Video | What it shows |
+|---|---|
+| [First complete system](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/connected_demo.mp4) | Seeing, predicting and planning joined up, 100 seconds |
+| [With the trained detector](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/connected_demo_trained.mp4) | The same clips, with autos found by the detector trained on Indian roads |
+| [Better road edges](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/road_edge_fix.mp4) | After the fix for dirt strips taken for road, 60 seconds |
+| [Turning](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/turning_demo.mp4) | Following a route through junctions, 60 seconds |
+
+The files are in [`videos/`](videos/).
+
 ## Steps
 
 | Step | File | What it does |
@@ -198,5 +211,5 @@ faces on posters. One picture removed is also too few to say how often a real pe
 ## Credit
 
 Video: [Bengaluru Driving Dataset](https://huggingface.co/datasets/AdityaNG/BengaluruDrivingDatasetRaw) by Aditya N Ganesh,
-Dhruval Pobbathi Badrinath, Harshith Mohan Kumar, Priya S and Surabhi Narayan (2023), MIT licence. The videos are not in this repository.
+Dhruval Pobbathi Badrinath, Harshith Mohan Kumar, Priya S and Surabhi Narayan (2023), MIT licence. The original videos are not in this repository.
 Models: see `vision/README.md` and `model/README.md`.

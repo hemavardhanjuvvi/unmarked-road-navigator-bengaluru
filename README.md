@@ -4,14 +4,6 @@ Created by **Hemavardhan** ([@hemavardhanjuvvi](https://github.com/hemavardhanju
 
 **Drive real Bengaluru roads with no usable lane markings, or let the car find its own way.**
 
-## Contributors
-
-<a href="https://github.com/hemavardhanjuvvi"><img src="https://github.com/hemavardhanjuvvi.png" width="80" height="80" alt="Hemavardhan"></a>
-
-**[Hemavardhan](https://github.com/hemavardhanjuvvi)**, Creator
-
-New contributors will be added here. See [CONTRIBUTING.md](CONTRIBUTING.md) to join in.
-
 ### ▶ Play Grand Traffic Auto: Bengaluru in your browser
 
 [![The car driving itself along MG Road](docs/images/game.jpg)](https://hemavardhan.itch.io/grand-traffic-auto-bengaluru)

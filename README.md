@@ -32,6 +32,19 @@ Free, nothing to install. Use Chrome on a computer; it has not been tested elsew
 11. [Jayanagar and the Green Line added](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/11-jayanagar/game/)
 12. [Malleshwaram and Whitefield added: all seven areas (current)](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/game/)
 
+**The Unreal game, from first to latest, to download**
+
+1. [First look](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-1-first-look.zip) (153 MB)
+2. [MG Road with the new light](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-2-mg-road.zip) (136 MB)
+3. [First 13 roads](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-3-first-13-roads.zip) (301 MB)
+4. [17 roads, Koramangala added](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-4-17-roads.zip) (349 MB)
+5. [All 29 roads, part 1](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-5-part1-13-roads.zip) (286 MB)
+6. [All 29 roads, part 2](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-5-part2-16-roads.zip) (318 MB)
+7. [Final, part 1](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-final-part1-13-roads.zip) (286 MB)
+8. [Final, part 2](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-final-part2-16-roads.zip) (318 MB)
+
+Unzip a build and start it with [serve_unreal.py](versions/serve_unreal.py); opening its file directly does not work. The final version also plays on itch.io, linked above.
+
 **The simulation, from first to latest**
 
 1. [First simulation](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/1-first-simulation/)
@@ -52,6 +65,10 @@ Free, nothing to install. Use Chrome on a computer; it has not been tested elsew
 
 **Other versions, to look at or download**
 
+- [Full Unreal project, with built levels](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-project.zip) (491 MB)
+- [465 pictures from the work on the game](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-pictures.zip) (264 MB)
+- [Build, test and training scripts, with results](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/pc-scripts-and-results.zip) (71 KB)
+- [Earlier car models](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/solidworks-earlier-versions.zip) (7 MB)
 - [First Unreal project: MG Road](versions/4-first-unreal/project/)
 - [First Unreal pictures](versions/4-first-unreal/)
 - [Unreal pictures on the way to the final look](versions/4-first-unreal/progress/)

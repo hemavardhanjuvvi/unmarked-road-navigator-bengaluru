@@ -5,7 +5,7 @@
     python evaluate.py predict --users checkpoint.pth   # add the detector trained on IDD ("trained"), keep the rest
 
 Labels are in eval/test_photos.json. Ground points and auto-rickshaw boxes were labelled for this
-project by Claude, by eye, before any model was run on these photos. All other boxes are Open Images V7.
+project by an AI assistant, by eye, before any model was run on these photos. All other boxes are Open Images V7.
 """
 import argparse
 import json

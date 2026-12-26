@@ -1,0 +1,284 @@
+{
+ "clips": {
+  "f1": {
+   "gps_metres": 104.0,
+   "road_point_error_under_20m": 0.132,
+   "road_seen_m": 40.0,
+   "road_users": 3.0,
+   "touch_share": {
+    "foresight": 0.0,
+    "learned": 0.0,
+    "reactive": 0.0
+   },
+   "side_gap_m": 1.14,
+   "trained_miss_3s_moving": 9.17
+  },
+  "f2": {
+   "gps_metres": 84.4,
+   "road_point_error_under_20m": 0.192,
+   "road_seen_m": 40.0,
+   "road_users": 10.2,
+   "touch_share": {
+    "foresight": 0.035,
+    "learned": 0.035,
+    "reactive": 0.035
+   },
+   "side_gap_m": 0.41,
+   "trained_miss_3s_moving": 3.64
+  },
+  "f3": {
+   "gps_metres": 108.2,
+   "road_point_error_under_20m": 0.229,
+   "road_seen_m": 40.0,
+   "road_users": 8.2,
+   "touch_share": {
+    "foresight": 0.0,
+    "learned": 0.012,
+    "reactive": 0.0
+   },
+   "side_gap_m": 1.66,
+   "trained_miss_3s_moving": 6.41
+  },
+  "f4": {
+   "gps_metres": 176.4,
+   "road_point_error_under_20m": 0.1,
+   "road_seen_m": 40.0,
+   "road_users": 8.4,
+   "touch_share": {
+    "foresight": 0.0,
+    "learned": 0.0,
+    "reactive": 0.0
+   },
+   "side_gap_m": 3.22,
+   "trained_miss_3s_moving": 5.31
+  }
+ },
+ "distance": {
+  "8-12 m": {
+   "points": 67,
+   "bias": 0.313,
+   "typical_error": 0.313,
+   "worst_tenth": 0.858
+  },
+  "12-20 m": {
+   "points": 219,
+   "bias": 0.152,
+   "typical_error": 0.154,
+   "worst_tenth": 0.906
+  },
+  "20-30 m": {
+   "points": 136,
+   "bias": 0.103,
+   "typical_error": 0.167,
+   "worst_tenth": 0.523
+  }
+ },
+ "prediction": {
+  "moving vehicles, 1.5 s": {
+   "cases": 230,
+   "still": [
+    10.92,
+    3.11,
+    14.29
+   ],
+   "constant": [
+    1.49,
+    0.89,
+    8.39
+   ],
+   "foresight": [
+    1.8,
+    0.88,
+    6.84
+   ],
+   "learned": [
+    2.42,
+    1.79,
+    10.52
+   ],
+   "foresight_best": [
+    1.33,
+    0.88,
+    5.43
+   ],
+   "learned_best": [
+    1.1,
+    0.52,
+    5.12
+   ]
+  },
+  "people, 1.5 s": {
+   "cases": 191,
+   "still": [
+    2.69,
+    1.75,
+    3.89
+   ],
+   "constant": [
+    2.26,
+    1.35,
+    8.01
+   ],
+   "foresight": [
+    2.37,
+    1.42,
+    3.86
+   ],
+   "learned": [
+    2.37,
+    1.42,
+    8.01
+   ],
+   "foresight_best": [
+    2.14,
+    1.3,
+    8.01
+   ],
+   "learned_best": [
+    2.14,
+    1.3,
+    8.01
+   ]
+  },
+  "moving vehicles, 3.0 s": {
+   "cases": 147,
+   "still": [
+    21.97,
+    5.97,
+    28.75
+   ],
+   "constant": [
+    2.72,
+    0.86,
+    12.46
+   ],
+   "foresight": [
+    3.05,
+    1.25,
+    11.65
+   ],
+   "learned": [
+    4.57,
+    3.51,
+    25.92
+   ],
+   "foresight_best": [
+    2.62,
+    1.17,
+    3.83
+   ],
+   "learned_best": [
+    1.84,
+    1.11,
+    11.44
+   ]
+  },
+  "people, 3.0 s": {
+   "cases": 99,
+   "still": [
+    4.83,
+    3.8,
+    7.7
+   ],
+   "constant": [
+    4.83,
+    4.18,
+    18.5
+   ],
+   "foresight": [
+    4.83,
+    3.8,
+    18.5
+   ],
+   "learned": [
+    4.83,
+    3.8,
+    18.5
+   ],
+   "foresight_best": [
+    4.42,
+    3.8,
+    18.5
+   ],
+   "learned_best": [
+    4.42,
+    3.8,
+    18.5
+   ]
+  }
+ },
+ "path": {
+  "foresight": {
+   "moments": 340,
+   "touch_share": 0.009,
+   "road_ends_moments": 14,
+   "drives_past_road_end": 0.357,
+   "side_gap_to_driver_m": [
+    1.64,
+    0.51,
+    3.13
+   ],
+   "ahead_of_driver_after_3s_m": [
+    -2.53,
+    -3.68,
+    -1.19
+   ],
+   "actions": {
+    "go": 0.05,
+    "left": 0.39,
+    "right": 0.06,
+    "slow": 0.28,
+    "brake": 0.22,
+    "wait": 0.0
+   }
+  },
+  "learned": {
+   "moments": 340,
+   "touch_share": 0.012,
+   "road_ends_moments": 14,
+   "drives_past_road_end": 0.357,
+   "side_gap_to_driver_m": [
+    1.68,
+    0.71,
+    3.11
+   ],
+   "ahead_of_driver_after_3s_m": [
+    -2.83,
+    -4.39,
+    -1.3
+   ],
+   "actions": {
+    "go": 0.06,
+    "left": 0.37,
+    "right": 0.06,
+    "slow": 0.26,
+    "brake": 0.24,
+    "wait": 0.0
+   }
+  },
+  "reactive": {
+   "moments": 340,
+   "touch_share": 0.009,
+   "road_ends_moments": 14,
+   "drives_past_road_end": 0.357,
+   "side_gap_to_driver_m": [
+    1.77,
+    0.66,
+    3.11
+   ],
+   "ahead_of_driver_after_3s_m": [
+    -1.27,
+    -3.17,
+    -0.32
+   ],
+   "actions": {
+    "go": 0.08,
+    "left": 0.41,
+    "right": 0.07,
+    "slow": 0.26,
+    "brake": 0.19,
+    "wait": 0.0
+   }
+  }
+ }
+}

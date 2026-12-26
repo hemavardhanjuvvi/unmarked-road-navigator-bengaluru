@@ -1,0 +1,9597 @@
+[
+{
+"id": "1035dea7a4eac7db",
+"split": "train",
+"title": "Ditala - Gujarat, India",
+"author": "Emmanuel DYAN",
+"source": "https://www.flickr.com/photos/emmanueldyan/5933470007",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.685795,
+0.291875,
+0.836312,
+0.420625
+],
+"group": false
+}
+],
+"points": [
+[
+0.1637,
+0.439,
+"?"
+],
+[
+0.3716,
+0.5232,
+"D"
+],
+[
+0.5434,
+0.5236,
+"D"
+],
+[
+0.8645,
+0.5128,
+"D"
+],
+[
+0.1468,
+0.7528,
+"D"
+],
+[
+0.4534,
+0.6688,
+"D"
+],
+[
+0.702,
+0.744,
+"D"
+],
+[
+0.9096,
+0.6707,
+"D"
+],
+[
+0.0578,
+0.8516,
+"D"
+],
+[
+0.4325,
+0.8464,
+"D"
+],
+[
+0.5488,
+0.8557,
+"D"
+],
+[
+0.8503,
+0.9277,
+"D"
+]
+],
+"markings": false,
+"autos": [
+[
+0,
+0.225,
+0.289,
+0.477
+]
+]
+},
+{
+"id": "a403fab2ef5eede6",
+"split": "train",
+"title": "Hangin' on the beach with the cows. #india #goa #agondabeach",
+"author": "Dennis Yang",
+"source": "https://www.flickr.com/photos/dennis/10939767253",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "cattle",
+"box": [
+0.0,
+0.354688,
+0.054688,
+0.392188
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.09375,
+0.3625,
+0.15625,
+0.392188
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.160938,
+0.353125,
+0.25,
+0.398438
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.184375,
+0.357812,
+0.2875,
+0.389062
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.278125,
+0.348437,
+0.365625,
+0.4125
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.301562,
+0.34375,
+0.401563,
+0.384375
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.407813,
+0.35,
+0.489062,
+0.404687
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.510938,
+0.34375,
+0.595312,
+0.401563
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.692187,
+0.340625,
+0.754687,
+0.384375
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.698438,
+0.423438,
+0.804688,
+0.507812
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.784375,
+0.33125,
+0.945312,
+0.471875
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.85625,
+0.46875,
+0.998438,
+0.614062
+],
+"group": false
+}
+]
+},
+{
+"id": "79009d9f76d7544a",
+"split": "train",
+"title": "jp5-India-April-051w",
+"author": "John Pannell",
+"source": "https://www.flickr.com/photos/johnpannell/33599207",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.27875,
+0.171667,
+0.71125,
+0.995
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.6675,
+0.335,
+0.99875,
+0.998333
+],
+"group": false
+}
+]
+},
+{
+"id": "2a2c3d75e506dd35",
+"split": "train",
+"title": "Beat Up Mumbai Taxi",
+"author": "Thomas Galvez",
+"source": "https://www.flickr.com/photos/togawanderings/8392053873",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.016667,
+0.034375,
+0.984167,
+0.938125
+],
+"group": false
+}
+]
+},
+{
+"id": "0072089fc56ab904",
+"split": "train",
+"title": "Ashok Leyland bus near Pondicherry",
+"author": "shankar s.",
+"source": "https://www.flickr.com/photos/shankaronline/7637738632",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "bus",
+"box": [
+0.23375,
+0.328333,
+0.7025,
+0.71
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.73,
+0.530833,
+0.793125,
+0.603333
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.871875,
+0.543333,
+0.885,
+0.556667
+],
+"group": false
+}
+],
+"points": [
+[
+0.0648,
+0.4409,
+"N"
+],
+[
+0.4518,
+0.5322,
+"N"
+],
+[
+0.6987,
+0.5233,
+"N"
+],
+[
+0.9369,
+0.5729,
+"?"
+],
+[
+0.1177,
+0.6624,
+"?"
+],
+[
+0.3249,
+0.7074,
+"D"
+],
+[
+0.6778,
+0.7502,
+"D"
+],
+[
+0.9257,
+0.7017,
+"?"
+],
+[
+0.0711,
+0.9781,
+"D"
+],
+[
+0.3643,
+0.928,
+"D"
+],
+[
+0.5645,
+0.8601,
+"D"
+],
+[
+0.8367,
+0.8943,
+"D"
+]
+],
+"markings": true,
+"autos": []
+},
+{
+"id": "855c7fef383cab79",
+"split": "train",
+"title": "India - Kanchipuram - 001",
+"author": "McKay Savage",
+"source": "https://www.flickr.com/photos/mckaysavage/1884769297",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.8575,
+0.756667,
+0.988125,
+0.9425
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.05375,
+0.625,
+0.50625,
+0.9225
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.0,
+0.6075,
+0.59125,
+0.844167
+],
+"group": true
+},
+{
+"kind": "car",
+"box": [
+0.0,
+0.604167,
+0.178125,
+0.855833
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.12,
+0.628333,
+0.249375,
+0.728333
+],
+"group": false
+}
+],
+"autos": [
+[
+0.595,
+0.653,
+0.716,
+0.774
+]
+]
+},
+{
+"id": "6c85575188a3f27b",
+"split": "train",
+"title": "Street scene in India, 1978",
+"author": "Nick",
+"source": "https://www.flickr.com/photos/34517490@N00/3302202070/",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.445,
+0.65251,
+0.56375,
+0.955598
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0675,
+0.469112,
+0.1575,
+0.706564
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.0,
+0.689189,
+0.075,
+0.967181
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.00125,
+0.521236,
+0.09875,
+0.837838
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.03625,
+0.561776,
+0.19125,
+0.712355
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.07125,
+0.65251,
+0.30625,
+0.955598
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.2425,
+0.610039,
+0.3775,
+0.945946
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.30875,
+0.57529,
+0.3625,
+0.662162
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.3375,
+0.683398,
+0.48,
+0.953668
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.40875,
+0.542471,
+0.48125,
+0.664093
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.49,
+0.567568,
+0.57,
+0.673745
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.61,
+0.517375,
+0.66,
+0.65251
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.16125,
+0.444015,
+0.24375,
+0.658301
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.2025,
+0.484556,
+0.33,
+0.679537
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.3225,
+0.343629,
+0.40375,
+0.534749
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.34875,
+0.46332,
+0.41375,
+0.700772
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.775,
+0.411197,
+0.82125,
+0.528958
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.56,
+0.550193,
+0.99875,
+0.934363
+],
+"group": false
+}
+]
+},
+{
+"id": "7bc3463d35756137",
+"split": "train",
+"title": "India ~ Streets of Old Delhi",
+"author": "VasenkaPhotography",
+"source": "https://www.flickr.com/photos/vasenka/7023271713",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.8625,
+0.4775,
+0.990625,
+0.5925
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.225625,
+0.434167,
+0.428125,
+0.503333
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.395625,
+0.426667,
+0.575,
+0.4975
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.779375,
+0.503333,
+0.9925,
+0.675
+],
+"group": false
+}
+],
+"points": [
+[
+0.0519,
+0.5177,
+"N"
+],
+[
+0.3597,
+0.546,
+"N"
+],
+[
+0.6233,
+0.5475,
+"N"
+],
+[
+0.9172,
+0.4602,
+"N"
+],
+[
+0.1239,
+0.715,
+"?"
+],
+[
+0.3408,
+0.7729,
+"D"
+],
+[
+0.6383,
+0.757,
+"N"
+],
+[
+0.823,
+0.6447,
+"N"
+],
+[
+0.1796,
+0.8999,
+"N"
+],
+[
+0.3079,
+0.9009,
+"?"
+],
+[
+0.6479,
+0.8718,
+"N"
+],
+[
+0.8026,
+0.8898,
+"?"
+]
+],
+"markings": false,
+"autos": [
+[
+0.136,
+0.507,
+0.31,
+0.761
+],
+[
+0.284,
+0.499,
+0.414,
+0.724
+],
+[
+0.4,
+0.469,
+0.805,
+0.999
+]
+]
+},
+{
+"id": "a5817fbc48b87143",
+"split": "train",
+"title": "Old Delhi",
+"author": "Geoff Stearns",
+"source": "https://www.flickr.com/photos/tensafefrogs/6412845097",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.834375,
+0.4475,
+0.954375,
+0.878333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.136875,
+0.745833,
+0.311875,
+0.983333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.768125,
+0.430833,
+0.796875,
+0.484167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.79125,
+0.434167,
+0.809375,
+0.484167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.905,
+0.444167,
+0.98125,
+0.814167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.370625,
+0.450833,
+0.418125,
+0.625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.379375,
+0.428333,
+0.39625,
+0.454167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.418125,
+0.424167,
+0.4325,
+0.483333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.43625,
+0.426667,
+0.448125,
+0.485
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.4375,
+0.439167,
+0.490625,
+0.56
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.530625,
+0.424167,
+0.55375,
+0.49
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.568125,
+0.4225,
+0.58375,
+0.485
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.645625,
+0.410833,
+0.66625,
+0.4725
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.67,
+0.4225,
+0.696875,
+0.470833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.7,
+0.435,
+0.734375,
+0.474167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.954375,
+0.499167,
+0.999375,
+0.885
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.145625,
+0.408333,
+0.386875,
+0.620833
+],
+"group": true
+},
+{
+"kind": "car",
+"box": [
+0.31875,
+0.4675,
+0.859375,
+0.816667
+],
+"group": false
+}
+],
+"autos": [
+[
+0,
+0.417,
+0.262,
+0.745
+]
+]
+},
+{
+"id": "db810f295ea45bc9",
+"split": "train",
+"title": "Palolem Beach, Goa",
+"author": "Mikhail Esteves",
+"source": "https://www.flickr.com/photos/jackol/85563899",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.18125,
+0.635,
+0.209375,
+0.758333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.239375,
+0.6275,
+0.26625,
+0.765
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.275625,
+0.643333,
+0.295,
+0.755
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.615,
+0.651667,
+0.631875,
+0.756667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.64625,
+0.641667,
+0.670625,
+0.739167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.915,
+0.725833,
+0.96125,
+0.7725
+],
+"group": false
+}
+]
+},
+{
+"id": "b41e93ce1ea0d9ca",
+"split": "train",
+"title": "Auto rickshaw",
+"author": "NeilsPhotography",
+"source": "https://www.flickr.com/photos/neilspicys/2349353960",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.7175,
+0.605083,
+0.99,
+0.974585
+],
+"group": false
+}
+],
+"autos": [
+[
+0,
+0.259,
+0.323,
+0.984
+],
+[
+0.347,
+0.259,
+0.69,
+0.773
+],
+[
+0.685,
+0.246,
+1,
+0.946
+]
+]
+},
+{
+"id": "dfcb16f5929904c8",
+"split": "train",
+"title": "India",
+"author": "Russ Bowling",
+"source": "https://www.flickr.com/photos/robphoto/3178224205",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.247794,
+0.326875,
+0.665988,
+0.65625
+],
+"group": false
+}
+]
+},
+{
+"id": "907ed55a7370a64b",
+"split": "train",
+"title": "India Trip 2009",
+"author": "Flying Cloud",
+"source": "https://www.flickr.com/photos/flying_cloud/3992467436",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.52125,
+0.746667,
+0.689375,
+0.994167
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.000625,
+0.523333,
+0.245,
+0.999167
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.62625,
+0.7175,
+0.999375,
+0.999167
+],
+"group": false
+}
+]
+},
+{
+"id": "dda9967743184c86",
+"split": "train",
+"title": "Bandra-Sion Road, Mumbai",
+"author": "Swaminathan",
+"source": "https://www.flickr.com/photos/araswami/385531016",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.0125,
+0.325,
+0.792188,
+0.8125
+],
+"group": false
+}
+]
+},
+{
+"id": "d0d39c3287299db3",
+"split": "train",
+"title": "India : Himachal Pradesh : Manali (... and up to Leh ...)",
+"author": "Miran  Rijavec",
+"source": "https://www.flickr.com/photos/miran/4135526597",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "truck",
+"box": [
+0.595,
+0.358333,
+0.815625,
+0.625
+],
+"group": false
+}
+],
+"points": [
+[
+0.0994,
+0.453,
+"N"
+],
+[
+0.3804,
+0.4522,
+"N"
+],
+[
+0.636,
+0.5478,
+"N"
+],
+[
+0.8751,
+0.5578,
+"D"
+],
+[
+0.0673,
+0.7252,
+"N"
+],
+[
+0.4531,
+0.7099,
+"D"
+],
+[
+0.5401,
+0.6495,
+"D"
+],
+[
+0.9495,
+0.7703,
+"N"
+],
+[
+0.1783,
+0.943,
+"D"
+],
+[
+0.3951,
+0.9334,
+"?"
+],
+[
+0.6879,
+0.8212,
+"N"
+],
+[
+0.9374,
+0.9371,
+"N"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "b7b9204d12432928",
+"split": "train",
+"title": "Calcutta bus, 1978",
+"author": "Nick",
+"source": "https://www.flickr.com/photos/34517490@N00/3430341126",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "bus",
+"box": [
+0.222437,
+0.10375,
+0.833656,
+0.585
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.7853,
+0.33625,
+1.0,
+0.89875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.736944,
+0.3825,
+0.7853,
+0.54125
+],
+"group": false
+}
+]
+},
+{
+"id": "e37c56ce605ead57",
+"split": "train",
+"title": "Tiruchirappalli, Tamil Nadu, India",
+"author": "Emmanuel DYAN",
+"source": "https://www.flickr.com/photos/emmanueldyan/8200204342",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.626177,
+0.420625,
+0.763653,
+0.644375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.012241,
+0.384375,
+0.107345,
+0.544375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.079096,
+0.41125,
+0.122411,
+0.520625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.125235,
+0.418125,
+0.194915,
+0.5375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.169492,
+0.3975,
+0.19774,
+0.506875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.709981,
+0.399375,
+0.820151,
+0.64875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.840866,
+0.385625,
+0.999058,
+0.61625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.87194,
+0.3975,
+0.915254,
+0.43
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0,
+0.40875,
+0.031073,
+0.574375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.072505,
+0.393125,
+0.113936,
+0.42875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.160075,
+0.405,
+0.172316,
+0.42375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.231638,
+0.4,
+0.280603,
+0.505625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.463277,
+0.408125,
+0.497175,
+0.45625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.55838,
+0.3925,
+0.620527,
+0.498125
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.645951,
+0.403125,
+0.661959,
+0.435625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.76742,
+0.403125,
+0.790019,
+0.439375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.795669,
+0.393125,
+0.872881,
+0.538125
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.851224,
+0.3825,
+0.999058,
+0.97125
+],
+"group": false
+}
+],
+"points": [
+[
+0.1323,
+0.4602,
+"N"
+],
+[
+0.4166,
+0.4227,
+"N"
+],
+[
+0.5445,
+0.5031,
+"D"
+],
+[
+0.9504,
+0.5045,
+"N"
+],
+[
+0.2087,
+0.6667,
+"D"
+],
+[
+0.4602,
+0.7549,
+"D"
+],
+[
+0.5611,
+0.7046,
+"D"
+],
+[
+0.8092,
+0.696,
+"D"
+],
+[
+0.1487,
+0.8546,
+"D"
+],
+[
+0.4004,
+0.8447,
+"D"
+],
+[
+0.5391,
+0.8663,
+"D"
+],
+[
+0.809,
+0.8438,
+"D"
+]
+],
+"markings": false,
+"autos": [
+[
+0.283,
+0.395,
+0.489,
+0.557
+]
+]
+},
+{
+"id": "0e3bd6afcd0913c0",
+"split": "train",
+"title": "A Louisiana lane in India",
+"author": "Jon Connell",
+"source": "https://www.flickr.com/photos/ciamabue/8661504662",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "bus",
+"box": [
+0.40875,
+0.556808,
+0.534375,
+0.784038
+],
+"group": false
+}
+],
+"points": [
+[
+0.0426,
+0.4965,
+"N"
+],
+[
+0.434,
+0.4826,
+"N"
+],
+[
+0.6056,
+0.422,
+"N"
+],
+[
+0.8935,
+0.4609,
+"N"
+],
+[
+0.0699,
+0.7304,
+"N"
+],
+[
+0.4408,
+0.7082,
+"N"
+],
+[
+0.6961,
+0.6429,
+"N"
+],
+[
+0.9259,
+0.7106,
+"N"
+],
+[
+0.1924,
+0.9329,
+"D"
+],
+[
+0.4196,
+0.9739,
+"D"
+],
+[
+0.6499,
+0.959,
+"D"
+],
+[
+0.936,
+0.9457,
+"N"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "40085b4126f4927e",
+"split": "train",
+"title": "Auto-Rickshaw",
+"author": "Tom Maisey",
+"source": "https://www.flickr.com/photos/tomm/95275802",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": []
+},
+{
+"id": "05346e2ccca8e7c8",
+"split": "train",
+"title": "Auto Rickshaw",
+"author": "Terry Whalebone",
+"source": "https://www.flickr.com/photos/terry_wha/191593442",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.0,
+0.229167,
+0.116875,
+0.545
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.8275,
+0.0,
+0.930625,
+0.2725
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.9575,
+0.0,
+0.999375,
+0.170833
+],
+"group": false
+}
+]
+},
+{
+"id": "14e48c8afdf4f518",
+"split": "train",
+"title": "\"Massacre Ghat\", scene of death during the mutiny, Cawnpore, India",
+"author": "Boston Public Library",
+"source": "https://www.flickr.com/photos/boston_public_library/14603933561",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.34,
+0.40125,
+0.446875,
+0.85625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.749375,
+0.3925,
+0.865625,
+0.6825
+],
+"group": false
+}
+]
+},
+{
+"id": "40f2b12ffe576425",
+"split": "train",
+"title": "Roadside Cows, Bangalore, India",
+"author": "Jay Bergesen",
+"source": "https://www.flickr.com/photos/jaybergesen/1628834126",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.0,
+0.432738,
+0.201875,
+0.855127
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.5275,
+0.174976,
+0.9375,
+0.637818
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.903125,
+0.202258,
+0.999375,
+0.553151
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.058125,
+0.19191,
+0.75375,
+0.816557
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.878125,
+0.193791,
+0.999375,
+0.572907
+],
+"group": false
+}
+]
+},
+{
+"id": "1d30ac61a910f5ec",
+"split": "train",
+"title": "Kochi Indien 2005",
+"author": "Kristine Riskær",
+"source": "https://www.flickr.com/photos/23339804@N00/961203288/",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.018125,
+0.540833,
+0.380625,
+1.0
+],
+"group": false
+}
+]
+},
+{
+"id": "180356479051165d",
+"split": "train",
+"title": "Varanasi, India",
+"author": "Jeff",
+"source": "https://www.flickr.com/photos/jneilson23/2945842579",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "cattle",
+"box": [
+0.460833,
+0.406875,
+0.648333,
+0.6775
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.011667,
+0.399375,
+0.105,
+0.54375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.1,
+0.395625,
+0.214167,
+0.62875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.1925,
+0.44,
+0.373333,
+0.6825
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.206667,
+0.41875,
+0.396667,
+0.7075
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.25,
+0.386875,
+0.285,
+0.475625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.314167,
+0.3775,
+0.356667,
+0.465
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.361667,
+0.38125,
+0.396667,
+0.458125
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.435,
+0.385,
+0.451667,
+0.41875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.454167,
+0.38125,
+0.463333,
+0.408125
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.458333,
+0.38125,
+0.4775,
+0.420625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.4875,
+0.38125,
+0.520833,
+0.436875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.549167,
+0.386875,
+0.565833,
+0.4275
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.684167,
+0.37375,
+0.7725,
+0.565
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.91,
+0.38875,
+0.999167,
+0.591875
+],
+"group": false
+}
+],
+"points": [
+[
+0.1747,
+0.5316,
+"N"
+],
+[
+0.4051,
+0.5663,
+"D"
+],
+[
+0.5876,
+0.4566,
+"N"
+],
+[
+0.9219,
+0.5133,
+"N"
+],
+[
+0.087,
+0.6644,
+"D"
+],
+[
+0.314,
+0.7378,
+"?"
+],
+[
+0.682,
+0.6458,
+"D"
+],
+[
+0.9251,
+0.7257,
+"D"
+],
+[
+0.2071,
+0.9537,
+"D"
+],
+[
+0.3396,
+0.9125,
+"D"
+],
+[
+0.5716,
+0.9305,
+"D"
+],
+[
+0.9541,
+0.8908,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "c33535307e0c5b56",
+"split": "train",
+"title": "Welcome to Delhi",
+"author": "Satish Krishnamurthy",
+"source": "https://www.flickr.com/photos/unlistedsightings/3375728435",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.320625,
+0.109167,
+0.999375,
+0.999167
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.555625,
+0.493333,
+0.629375,
+0.7775
+],
+"group": false
+}
+],
+"autos": [
+[
+0.117,
+0.215,
+0.433,
+0.973
+]
+]
+},
+{
+"id": "07efc57f7d5752f1",
+"split": "train",
+"title": "Cricket Match @ Bangalore",
+"author": "Shovon Chakraborty",
+"source": "https://www.flickr.com/photos/20990961@N02/4384953388",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.0,
+0.22,
+0.256875,
+0.99
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.284375,
+0.301667,
+0.501875,
+0.438333
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.175,
+0.316667,
+0.254375,
+0.449167
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.540625,
+0.308333,
+0.653125,
+0.42
+],
+"group": false
+}
+]
+},
+{
+"id": "bcbde4b82c7a1064",
+"split": "train",
+"title": "Force India VJM06",
+"author": "Nacho",
+"source": "https://www.flickr.com/photos/gonmi/8516626854",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.17,
+0.48866,
+0.9525,
+0.756701
+],
+"group": false
+}
+]
+},
+{
+"id": "984560f217f42f11",
+"split": "train",
+"title": "Old Lady, Street, Jaipur",
+"author": "Jaymis Loveday",
+"source": "https://www.flickr.com/photos/jaymis/2274382587",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.4,
+0.530075,
+0.6075,
+0.734962
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.79125,
+0.471804,
+0.8575,
+0.712406
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0,
+0.601504,
+0.07,
+0.759399
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.09625,
+0.37594,
+0.265,
+0.862782
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.75375,
+0.494361,
+0.8,
+0.646617
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.88125,
+0.464286,
+0.92625,
+0.552632
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.92625,
+0.471804,
+0.9675,
+0.569549
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.955,
+0.441729,
+0.99125,
+0.554511
+],
+"group": false
+}
+]
+},
+{
+"id": "466f8d1a188c93f8",
+"split": "train",
+"title": "Pune, India",
+"author": "Shack Dwellers International",
+"source": "https://www.flickr.com/photos/sdinet/6828397353",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.431875,
+0.331487,
+0.594375,
+0.804589
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.825,
+0.31962,
+0.878125,
+0.454905
+],
+"group": false
+}
+]
+},
+{
+"id": "cdb59a6175ab7fb6",
+"split": "train",
+"title": "Unjha - Gujarat, India",
+"author": "Emmanuel DYAN",
+"source": "https://www.flickr.com/photos/emmanueldyan/4589480134",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.359375,
+0.36811,
+0.465,
+0.822835
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.23375,
+0.386811,
+0.318125,
+0.786417
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.46375,
+0.403543,
+0.56875,
+0.812992
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.2225,
+0.358268,
+0.34,
+0.497047
+],
+"group": false
+}
+],
+"points": [
+[
+0.0775,
+0.5603,
+"N"
+],
+[
+0.4367,
+0.5086,
+"N"
+],
+[
+0.5707,
+0.4715,
+"N"
+],
+[
+0.9118,
+0.4903,
+"N"
+],
+[
+0.1621,
+0.7433,
+"N"
+],
+[
+0.3806,
+0.7717,
+"N"
+],
+[
+0.6226,
+0.6237,
+"D"
+],
+[
+0.8293,
+0.7026,
+"N"
+],
+[
+0.1463,
+0.9384,
+"N"
+],
+[
+0.2937,
+0.8591,
+"D"
+],
+[
+0.5721,
+0.9244,
+"D"
+],
+[
+0.8685,
+0.9687,
+"?"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "0e19a691b96d8124",
+"split": "train",
+"title": "India - 8",
+"author": "Rafael Nepô",
+"source": "https://www.flickr.com/photos/rafaelnepo/15421537699",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.491875,
+0.631332,
+0.75375,
+0.949343
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.265625,
+0.657598,
+0.33375,
+0.844278
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.320625,
+0.661351,
+0.374375,
+0.831144
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.384375,
+0.670732,
+0.5125,
+0.826454
+],
+"group": false
+}
+],
+"points": [
+[
+0.1574,
+0.5717,
+"N"
+],
+[
+0.4166,
+0.5035,
+"N"
+],
+[
+0.6963,
+0.5484,
+"N"
+],
+[
+0.9115,
+0.5477,
+"N"
+],
+[
+0.1707,
+0.7546,
+"N"
+],
+[
+0.4285,
+0.631,
+"N"
+],
+[
+0.6147,
+0.7724,
+"N"
+],
+[
+0.8884,
+0.7385,
+"N"
+],
+[
+0.1319,
+0.851,
+"N"
+],
+[
+0.4428,
+0.9639,
+"D"
+],
+[
+0.672,
+0.9783,
+"?"
+],
+[
+0.8245,
+0.913,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "3b4378072a032400",
+"split": "train",
+"title": "Udaipur cow",
+"author": "Selmer van Alten",
+"source": "https://www.flickr.com/photos/selmer/5371271710",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.29875,
+0.280112,
+0.344375,
+0.469655
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.154375,
+0.348273,
+0.251875,
+0.616247
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.200625,
+0.272642,
+0.21875,
+0.318394
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.255625,
+0.276377,
+0.303125,
+0.457516
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.26375,
+0.22409,
+0.2725,
+0.264239
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.294375,
+0.238095,
+0.31125,
+0.276377
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.42,
+0.280112,
+0.461875,
+0.421102
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.496875,
+0.306256,
+0.57125,
+0.42577
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.4625,
+0.484594,
+0.650625,
+0.999066
+],
+"group": false
+}
+],
+"points": [
+[
+0.2103,
+0.5664,
+"N"
+],
+[
+0.3646,
+0.4798,
+"D"
+],
+[
+0.5664,
+0.5346,
+"N"
+],
+[
+0.8401,
+0.5666,
+"N"
+],
+[
+0.1143,
+0.7508,
+"?"
+],
+[
+0.3349,
+0.7588,
+"D"
+],
+[
+0.7091,
+0.6779,
+"D"
+],
+[
+0.9065,
+0.6261,
+"N"
+],
+[
+0.1889,
+0.9414,
+"D"
+],
+[
+0.2917,
+0.9046,
+"D"
+],
+[
+0.6928,
+0.8546,
+"D"
+],
+[
+0.8777,
+0.9039,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "84828d109c380c3b",
+"split": "train",
+"title": "Orissa, India",
+"author": "Achilli Family | Journeys",
+"source": "https://www.flickr.com/photos/achillifamily/13910161226",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.2415,
+0.251875,
+0.490846,
+0.9025
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.0,
+0.330625,
+0.776809,
+0.814375
+],
+"group": true
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.47864,
+0.38875,
+0.803836,
+0.580625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.453357,
+0.131875,
+0.999128,
+0.999375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0,
+0.201875,
+0.14211,
+0.561875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.081953,
+0.258125,
+0.156059,
+0.38375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.115083,
+0.260625,
+0.126417,
+0.27625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.252833,
+0.2725,
+0.295554,
+0.353125
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.424586,
+0.279375,
+0.476896,
+0.4025
+],
+"group": false
+}
+]
+},
+{
+"id": "09d504a3f3683eec",
+"split": "train",
+"title": "India : the streets, New-Dehli \" Rickshaw & Vespa \" 24 x 36 mm",
+"author": "(vincent desjardins)",
+"source": "https://www.flickr.com/photos/endymion120/4874907914",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.001658,
+0.460762,
+0.059701,
+0.569507
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.011609,
+0.452915,
+0.220564,
+0.670404
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.079602,
+0.433857,
+0.131012,
+0.494395
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.096186,
+0.413677,
+0.169154,
+0.474215
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.127695,
+0.464126,
+0.180763,
+0.542601
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.177446,
+0.410314,
+0.199005,
+0.443946
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.179104,
+0.431614,
+0.278607,
+0.618834
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.21393,
+0.383408,
+0.253731,
+0.422646
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.217247,
+0.355381,
+0.655058,
+0.467489
+],
+"group": true
+},
+{
+"kind": "person",
+"box": [
+0.509121,
+0.423767,
+0.593698,
+0.528027
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.699834,
+0.502242,
+0.794362,
+0.695067
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.74461,
+0.406951,
+0.817579,
+0.452915
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.817579,
+0.424888,
+0.868988,
+0.449552
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.824212,
+0.513453,
+0.963516,
+0.573991
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.862355,
+0.413677,
+0.883914,
+0.446188
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.887231,
+0.413677,
+0.933665,
+0.44843
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.93864,
+0.424888,
+0.976783,
+0.452915
+],
+"group": false
+}
+],
+"points": [
+[
+0.1271,
+0.5059,
+"N"
+],
+[
+0.3323,
+0.5218,
+"N"
+],
+[
+0.5757,
+0.4579,
+"N"
+],
+[
+0.7997,
+0.4774,
+"N"
+],
+[
+0.0998,
+0.7747,
+"D"
+],
+[
+0.3669,
+0.6239,
+"D"
+],
+[
+0.571,
+0.6632,
+"D"
+],
+[
+0.8363,
+0.6463,
+"N"
+],
+[
+0.1191,
+0.8627,
+"D"
+],
+[
+0.4184,
+0.9435,
+"D"
+],
+[
+0.5751,
+0.9202,
+"D"
+],
+[
+0.8758,
+0.8948,
+"D"
+]
+],
+"markings": false,
+"autos": [
+[
+0.651,
+0.448,
+1,
+0.838
+]
+]
+},
+{
+"id": "abe6d9e005c6c0d6",
+"split": "train",
+"title": "Ditala - Gujarat, India",
+"author": "Emmanuel DYAN",
+"source": "https://www.flickr.com/photos/emmanueldyan/5933441785",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "cattle",
+"box": [
+0.524375,
+0.273754,
+0.976875,
+0.914393
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.0,
+0.283161,
+0.36375,
+0.84666
+],
+"group": false
+}
+]
+},
+{
+"id": "671b3611e1775d0b",
+"split": "train",
+"title": "Mysore street scene",
+"author": "Ryan",
+"source": "https://www.flickr.com/photos/ryanready/6118920258",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.925,
+0.481805,
+0.98375,
+0.646288
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.384375,
+0.483261,
+0.493125,
+0.756914
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.2025,
+0.187773,
+0.38375,
+0.647744
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.65375,
+0.425036,
+0.7125,
+0.522562
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.490625,
+0.404658,
+0.545625,
+0.503639
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.57375,
+0.419214,
+0.63125,
+0.563319
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.001875,
+0.368268,
+0.03625,
+0.573508
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.045625,
+0.353712,
+0.079375,
+0.564774
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.076875,
+0.326055,
+0.09125,
+0.381368
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.1975,
+0.395924,
+0.226875,
+0.604076
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.233125,
+0.245997,
+0.27,
+0.423581
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.405625,
+0.371179,
+0.490625,
+0.668122
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.49625,
+0.37409,
+0.53125,
+0.451237
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.516875,
+0.331878,
+0.54625,
+0.407569
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.58125,
+0.37409,
+0.618125,
+0.448326
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.591875,
+0.426492,
+0.695625,
+0.889374
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.594375,
+0.362445,
+0.6325,
+0.515284
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.6775,
+0.359534,
+0.698125,
+0.462882
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.718125,
+0.3377,
+0.735,
+0.49345
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.75625,
+0.37409,
+0.798125,
+0.557496
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.8275,
+0.390102,
+0.845625,
+0.496361
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.924375,
+0.387191,
+0.975625,
+0.601164
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.968125,
+0.390102,
+0.995625,
+0.490539
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.9875,
+0.377001,
+0.999375,
+0.459971
+],
+"group": false
+}
+],
+"points": [
+[
+0.0945,
+0.5139,
+"N"
+],
+[
+0.4593,
+0.5737,
+"N"
+],
+[
+0.7058,
+0.5436,
+"?"
+],
+[
+0.9534,
+0.4227,
+"N"
+],
+[
+0.1848,
+0.6724,
+"D"
+],
+[
+0.3514,
+0.6441,
+"D"
+],
+[
+0.6654,
+0.7073,
+"N"
+],
+[
+0.8589,
+0.6627,
+"D"
+],
+[
+0.1863,
+0.9405,
+"D"
+],
+[
+0.4549,
+0.8744,
+"D"
+],
+[
+0.5814,
+0.9595,
+"D"
+],
+[
+0.8503,
+0.8815,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "a3f17d42c2f0c776",
+"split": "train",
+"title": "Somewhere in Gujarat, India",
+"author": "Emmanuel DYAN",
+"source": "https://www.flickr.com/photos/emmanueldyan/5934219236/",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.0,
+0.373471,
+0.033125,
+0.699906
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.11125,
+0.317968,
+0.126875,
+0.342427
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.131875,
+0.316087,
+0.140625,
+0.340546
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.325625,
+0.453434,
+0.3475,
+0.519285
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.326875,
+0.452493,
+0.495625,
+0.80715
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.3475,
+0.458137,
+0.3675,
+0.503293
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.391875,
+0.472248,
+0.41375,
+0.531515
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.41875,
+0.444967,
+0.440625,
+0.522107
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.52375,
+0.400753,
+0.57375,
+0.617121
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.544375,
+0.393227,
+0.56125,
+0.452493
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.644375,
+0.402634,
+0.67625,
+0.483537
+],
+"group": false
+}
+],
+"points": [
+[
+0.181,
+0.4426,
+"N"
+],
+[
+0.4403,
+0.5309,
+"N"
+],
+[
+0.6938,
+0.4993,
+"?"
+],
+[
+0.7904,
+0.482,
+"N"
+],
+[
+0.1175,
+0.7081,
+"N"
+],
+[
+0.3291,
+0.7358,
+"N"
+],
+[
+0.5418,
+0.6792,
+"N"
+],
+[
+0.9202,
+0.632,
+"N"
+],
+[
+0.094,
+0.8549,
+"N"
+],
+[
+0.2875,
+0.8502,
+"N"
+],
+[
+0.6496,
+0.8431,
+"D"
+],
+[
+0.9606,
+0.9124,
+"D"
+]
+],
+"markings": false,
+"autos": [
+[
+0,
+0.341,
+0.558,
+1
+]
+]
+},
+{
+"id": "30b13e4d5b7084fb",
+"split": "train",
+"title": "Hindustan Ambassador (1950s Morris Oxford derivative) built in India",
+"author": "Andrew Bone",
+"source": "https://www.flickr.com/photos/andreboeni/16972182030",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.4525,
+0.660534,
+0.876875,
+0.941122
+],
+"group": false
+}
+]
+},
+{
+"id": "c5b8cf76bbecfe43",
+"split": "train",
+"title": "14 hours to Delhi in coach on UA 82, it's all about the destination!",
+"author": "Stefan Krasowski",
+"source": "https://www.flickr.com/photos/rapidtravelchai/13488442423",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": []
+},
+{
+"id": "f7082a41d59079dd",
+"split": "train",
+"title": "India New Delhi Pahar Ganj",
+"author": "Miran  Rijavec",
+"source": "https://www.flickr.com/photos/miran/2266749651",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.00875,
+0.43,
+0.025625,
+0.483333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.029375,
+0.411667,
+0.149375,
+0.728333
+],
+"group": true
+},
+{
+"kind": "person",
+"box": [
+0.31625,
+0.3975,
+0.3725,
+0.581667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.3175,
+0.426667,
+0.336875,
+0.468333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.3575,
+0.3875,
+0.414375,
+0.594167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.82625,
+0.495833,
+0.920625,
+0.981667
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.10625,
+0.425833,
+0.173125,
+0.465833
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.1175,
+0.441667,
+0.174375,
+0.514167
+],
+"group": false
+}
+],
+"points": [
+[
+0.0696,
+0.5203,
+"N"
+],
+[
+0.4624,
+0.5038,
+"N"
+],
+[
+0.6703,
+0.488,
+"N"
+],
+[
+0.8123,
+0.522,
+"N"
+],
+[
+0.1166,
+0.7283,
+"D"
+],
+[
+0.4007,
+0.7625,
+"D"
+],
+[
+0.6061,
+0.7269,
+"?"
+],
+[
+0.9283,
+0.7649,
+"N"
+],
+[
+0.2014,
+0.8928,
+"D"
+],
+[
+0.351,
+0.9018,
+"D"
+],
+[
+0.7062,
+0.9629,
+"D"
+],
+[
+0.7964,
+0.9798,
+"D"
+]
+],
+"markings": false,
+"autos": [
+[
+0.169,
+0.409,
+0.277,
+0.574
+]
+]
+},
+{
+"id": "a3bfc146e145bd60",
+"split": "train",
+"title": "Hyderabad - Goods Carrier",
+"author": "Curt Smith",
+"source": "https://www.flickr.com/photos/curtsm/3483041162",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.859167,
+0.6025,
+0.973333,
+0.84
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.043333,
+0.13375,
+0.835833,
+0.92125
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.839167,
+0.4975,
+0.989167,
+0.68375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.438333,
+0.205,
+0.513333,
+0.3425
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.535833,
+0.1575,
+0.611667,
+0.365
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.854167,
+0.475,
+0.951667,
+0.77875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.916667,
+0.49375,
+0.99,
+0.76125
+],
+"group": false
+}
+]
+},
+{
+"id": "c10646f7f9bf2525",
+"split": "train",
+"title": "On the way to Ambaji - Gujarat, India",
+"author": "Emmanuel DYAN",
+"source": "https://www.flickr.com/photos/emmanueldyan/4587752566",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [],
+"points": [
+[
+0.1019,
+0.4764,
+"N"
+],
+[
+0.3107,
+0.5318,
+"N"
+],
+[
+0.6381,
+0.4217,
+"N"
+],
+[
+0.8447,
+0.4511,
+"N"
+],
+[
+0.1261,
+0.6815,
+"N"
+],
+[
+0.3144,
+0.6438,
+"N"
+],
+[
+0.6368,
+0.72,
+"D"
+],
+[
+0.837,
+0.6568,
+"?"
+],
+[
+0.2017,
+0.9445,
+"D"
+],
+[
+0.3101,
+0.9675,
+"D"
+],
+[
+0.6514,
+0.9763,
+"D"
+],
+[
+0.8812,
+0.9338,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "12712f18dbe67bf7",
+"split": "train",
+"title": "Mumbai Terror Attacks",
+"author": "Apoorva Guptay",
+"source": "https://www.flickr.com/photos/guptay/3130871155",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.281905,
+0.210227,
+0.592381,
+0.659091
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.502857,
+0.0,
+0.944762,
+0.633523
+],
+"group": false
+}
+]
+},
+{
+"id": "e62403ea826699e4",
+"split": "train",
+"title": "India Polio Communication Review 2011 (11182011) 443",
+"author": "CDC Global",
+"source": "https://www.flickr.com/photos/cdcglobal/8190819717",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.493125,
+0.4725,
+0.62125,
+0.790833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.004375,
+0.465,
+0.1,
+0.975
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.140625,
+0.694167,
+0.30625,
+0.999167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.5575,
+0.319167,
+0.583125,
+0.445
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.6075,
+0.355,
+0.64,
+0.435833
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.508125,
+0.370833,
+0.585625,
+0.534167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.12875,
+0.4725,
+0.25875,
+0.865
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.155625,
+0.424167,
+0.264375,
+0.825
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.351875,
+0.4,
+0.425625,
+0.703333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.5575,
+0.303333,
+0.574375,
+0.35
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.576875,
+0.306667,
+0.609375,
+0.4675
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.635,
+0.319167,
+0.675,
+0.41
+],
+"group": false
+}
+],
+"points": [
+[
+0.1391,
+0.4301,
+"N"
+],
+[
+0.4518,
+0.4712,
+"D"
+],
+[
+0.6469,
+0.5308,
+"N"
+],
+[
+0.7948,
+0.5462,
+"N"
+],
+[
+0.083,
+0.6271,
+"N"
+],
+[
+0.436,
+0.7768,
+"D"
+],
+[
+0.7071,
+0.6483,
+"N"
+],
+[
+0.9573,
+0.7607,
+"N"
+],
+[
+0.1046,
+0.8335,
+"D"
+],
+[
+0.4219,
+0.9544,
+"D"
+],
+[
+0.6377,
+0.8341,
+"?"
+],
+[
+0.8884,
+0.8282,
+"N"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "3cd4d0b5fae27fbc",
+"split": "train",
+"title": "India - Bangalore - 001 - Lalbagh Park",
+"author": "McKay Savage",
+"source": "https://www.flickr.com/photos/mckaysavage/352622021",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "bus",
+"box": [
+0.08125,
+0.803333,
+0.22625,
+0.871667
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.1825,
+0.779167,
+0.293125,
+0.855833
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.278125,
+0.768333,
+0.355625,
+0.856667
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.323125,
+0.75,
+0.369375,
+0.830833
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.510625,
+0.768333,
+0.558125,
+0.8375
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.511875,
+0.7275,
+0.561875,
+0.7725
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.525625,
+0.795833,
+0.61,
+0.868333
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.426875,
+0.708333,
+0.4475,
+0.724167
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.56375,
+0.7225,
+0.581875,
+0.740833
+],
+"group": false
+}
+]
+},
+{
+"id": "d2a975512c153a53",
+"split": "train",
+"title": "Purani Delhi - This is Alternative Energy",
+"author": "Madhav Pai",
+"source": "https://www.flickr.com/photos/madpai/301219921",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.158203,
+0.40625,
+0.288086,
+0.807292
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.170898,
+0.429688,
+0.203125,
+0.49349
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.239258,
+0.425781,
+0.279297,
+0.50651
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.293945,
+0.389323,
+0.333008,
+0.458333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.322266,
+0.385417,
+0.381836,
+0.49349
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.362305,
+0.373698,
+0.404297,
+0.496094
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.422852,
+0.384115,
+0.453125,
+0.52474
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.462891,
+0.384115,
+0.492188,
+0.46875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.491211,
+0.388021,
+0.512695,
+0.46875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.521484,
+0.361979,
+0.552734,
+0.46875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.577148,
+0.356771,
+0.610352,
+0.404948
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.601562,
+0.359375,
+0.621094,
+0.389323
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.647461,
+0.25651,
+0.804688,
+0.55599
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.652344,
+0.348958,
+0.68457,
+0.445312
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.730469,
+0.33724,
+0.999023,
+0.998698
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.780273,
+0.192708,
+0.916992,
+0.544271
+],
+"group": false
+}
+],
+"points": [
+[
+0.0647,
+0.5112,
+"N"
+],
+[
+0.4266,
+0.4871,
+"?"
+],
+[
+0.5451,
+0.54,
+"N"
+],
+[
+0.9396,
+0.4245,
+"N"
+],
+[
+0.1751,
+0.737,
+"D"
+],
+[
+0.3781,
+0.7646,
+"D"
+],
+[
+0.6489,
+0.7183,
+"N"
+],
+[
+0.8838,
+0.6804,
+"N"
+],
+[
+0.1582,
+0.8873,
+"D"
+],
+[
+0.4499,
+0.8475,
+"D"
+],
+[
+0.579,
+0.8654,
+"D"
+],
+[
+0.9176,
+0.958,
+"N"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "fd836fac10e10deb",
+"split": "train",
+"title": "Hyderabad - Warangal Highway scenes",
+"author": "ShashiBellamkonda",
+"source": "https://www.flickr.com/photos/drbeachvacation/2660339295",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.51375,
+0.478333,
+0.74375,
+0.733333
+],
+"group": false
+}
+],
+"points": [
+[
+0.1283,
+0.5741,
+"N"
+],
+[
+0.3792,
+0.5464,
+"N"
+],
+[
+0.5403,
+0.482,
+"N"
+],
+[
+0.9158,
+0.4211,
+"N"
+],
+[
+0.2057,
+0.6908,
+"?"
+],
+[
+0.322,
+0.7781,
+"D"
+],
+[
+0.7022,
+0.6342,
+"N"
+],
+[
+0.8214,
+0.6794,
+"N"
+],
+[
+0.0558,
+0.8645,
+"D"
+],
+[
+0.4163,
+0.8378,
+"D"
+],
+[
+0.5791,
+0.9473,
+"D"
+],
+[
+0.9497,
+0.9631,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "8e15ef9158bcf3a5",
+"split": "train",
+"title": "Old Delhi, India",
+"author": "Jason Rogers",
+"source": "https://www.flickr.com/photos/restlessglobetrotter/8199047561",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.21375,
+0.700833,
+0.266875,
+0.875833
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.359375,
+0.775833,
+0.52,
+0.958333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.1075,
+0.680833,
+0.15125,
+0.811667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.385,
+0.719167,
+0.476875,
+0.890833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.550625,
+0.7,
+0.605625,
+0.8975
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.695,
+0.716667,
+0.74125,
+0.879167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.751875,
+0.725833,
+0.781875,
+0.840833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.9625,
+0.720833,
+0.999375,
+0.815
+],
+"group": false
+}
+]
+},
+{
+"id": "18dd3a7f3e60cd5a",
+"split": "train",
+"title": "Road Trip in India",
+"author": "bjoern",
+"source": "https://www.flickr.com/photos/bjoern/5575552937",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.091797,
+0.451823,
+0.12793,
+0.580729
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.151367,
+0.446615,
+0.19043,
+0.513021
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.231445,
+0.440104,
+0.282227,
+0.516927
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.276367,
+0.423177,
+0.323242,
+0.518229
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.317383,
+0.384115,
+0.43457,
+0.58724
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.398438,
+0.424479,
+0.450195,
+0.683594
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.436523,
+0.454427,
+0.5,
+0.678385
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.829102,
+0.5,
+0.886719,
+0.632812
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.849609,
+0.43099,
+0.961914,
+0.714844
+],
+"group": false
+}
+]
+},
+{
+"id": "06ae9bc9017b3d06",
+"split": "train",
+"title": "Jaipur",
+"author": "cprogrammer",
+"source": "https://www.flickr.com/photos/cprogrammer/54111080",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.0175,
+0.750943,
+0.2675,
+0.984906
+],
+"group": false
+}
+]
+},
+{
+"id": "504ec177c0b975fa",
+"split": "train",
+"title": "Man, Jaipur",
+"author": "Jaymis Loveday",
+"source": "https://www.flickr.com/photos/jaymis/2275178106/",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.0,
+0.663534,
+0.0175,
+0.733083
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.1525,
+0.009398,
+0.57625,
+0.99812
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.7,
+0.719925,
+0.72125,
+0.834586
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.7775,
+0.701128,
+0.80375,
+0.787594
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.85,
+0.719925,
+0.885,
+0.834586
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.90625,
+0.699248,
+0.93875,
+0.808271
+],
+"group": false
+}
+]
+},
+{
+"id": "c81ac9d1df893ccc",
+"split": "train",
+"title": "Tuk Tuk in front of Ummaid Bhavan Palace, Jodhpur",
+"author": "Sankara Subramanian",
+"source": "https://www.flickr.com/photos/sankaracs/14854543731",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [],
+"autos": [
+[
+0.433,
+0.538,
+0.661,
+0.77
+]
+]
+},
+{
+"id": "25f8532b745ba7ee",
+"split": "train",
+"title": "Jodhpur, Rajasthan, India",
+"author": "Tomas Belcik",
+"source": "https://www.flickr.com/photos/gofootloose/8331275848",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.275,
+0.69,
+0.714375,
+0.999167
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.37875,
+0.551667,
+0.39125,
+0.640833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.08125,
+0.455,
+0.11625,
+0.605
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0825,
+0.438333,
+0.173125,
+0.7
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.135625,
+0.45,
+0.195,
+0.6375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.19875,
+0.463333,
+0.289375,
+0.718333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.249375,
+0.444167,
+0.30375,
+0.628333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.293125,
+0.504167,
+0.34875,
+0.709167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.30625,
+0.444167,
+0.3425,
+0.545833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.31,
+0.435833,
+0.443125,
+0.78
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.385,
+0.469167,
+0.42625,
+0.570833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.3925,
+0.430833,
+0.57875,
+0.914167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.521875,
+0.465,
+0.55125,
+0.52
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.804375,
+0.443333,
+0.835625,
+0.529167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.869375,
+0.434167,
+0.914375,
+0.488333
+],
+"group": false
+}
+]
+},
+{
+"id": "1149a00a779f8659",
+"split": "train",
+"title": "Near Delhi Gate @ Lahore",
+"author": "Guilhem Vellut",
+"source": "https://www.flickr.com/photos/o_0/15286150537",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.824375,
+0.211667,
+0.89125,
+0.466667
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.833125,
+0.3475,
+0.97875,
+0.8525
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.070625,
+0.251667,
+0.1,
+0.364167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.13375,
+0.259167,
+0.16875,
+0.324167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.419375,
+0.260833,
+0.468125,
+0.320833
+],
+"group": false
+}
+]
+},
+{
+"id": "10ac3d9d70a21440",
+"split": "train",
+"title": "HiH - SWM - Bombay Visit - 13 - Matheran biogas plant",
+"author": "McKay Savage",
+"source": "https://www.flickr.com/photos/mckaysavage/5184505130",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": []
+},
+{
+"id": "b0155854ff172924",
+"split": "train",
+"title": "Monsoon Magic: Pune/ Poona",
+"author": "shankar s.",
+"source": "https://www.flickr.com/photos/shankaronline/7637976964",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.493125,
+0.3125,
+0.568125,
+0.473333
+],
+"group": false
+}
+],
+"points": [
+[
+0.0719,
+0.5002,
+"N"
+],
+[
+0.4172,
+0.445,
+"D"
+],
+[
+0.5966,
+0.5076,
+"D"
+],
+[
+0.7976,
+0.4782,
+"N"
+],
+[
+0.0656,
+0.7485,
+"N"
+],
+[
+0.4225,
+0.6587,
+"D"
+],
+[
+0.5835,
+0.7539,
+"D"
+],
+[
+0.9308,
+0.6563,
+"?"
+],
+[
+0.0675,
+0.9687,
+"N"
+],
+[
+0.3097,
+0.8583,
+"N"
+],
+[
+0.6697,
+0.9095,
+"D"
+],
+[
+0.9165,
+0.9612,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "38da90c11e08142b",
+"split": "train",
+"title": "India - Faces - rural kids on their way to school",
+"author": "McKay Savage",
+"source": "https://www.flickr.com/photos/mckaysavage/2832084021",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.163125,
+0.445833,
+0.2325,
+0.7925
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.165625,
+0.24,
+0.50375,
+0.801667
+],
+"group": true
+},
+{
+"kind": "person",
+"box": [
+0.216875,
+0.238333,
+0.386875,
+0.646667
+],
+"group": true
+},
+{
+"kind": "person",
+"box": [
+0.39375,
+0.420833,
+0.44625,
+0.524167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.4,
+0.415833,
+0.453125,
+0.556667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.43875,
+0.405,
+0.51,
+0.569167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.543125,
+0.445,
+0.620625,
+0.75
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.653125,
+0.441667,
+0.729375,
+0.739167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.799375,
+0.484167,
+0.82375,
+0.56
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.96625,
+0.525833,
+0.975,
+0.546667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.984375,
+0.51,
+0.996875,
+0.545
+],
+"group": false
+}
+],
+"points": [
+[
+0.136,
+0.5091,
+"N"
+],
+[
+0.3395,
+0.5671,
+"N"
+],
+[
+0.6716,
+0.4649,
+"N"
+],
+[
+0.8173,
+0.4647,
+"N"
+],
+[
+0.1411,
+0.6842,
+"N"
+],
+[
+0.3028,
+0.729,
+"D"
+],
+[
+0.6646,
+0.6654,
+"N"
+],
+[
+0.8704,
+0.7184,
+"D"
+],
+[
+0.0776,
+0.8947,
+"D"
+],
+[
+0.4464,
+0.8879,
+"D"
+],
+[
+0.5491,
+0.9476,
+"D"
+],
+[
+0.7941,
+0.8538,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "6b78a26041611117",
+"split": "train",
+"title": "Lalitha Mahal Palace Hotel, Mysore",
+"author": "Brian Snelson",
+"source": "https://www.flickr.com/photos/exfordy/363860524",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.20875,
+0.531895,
+0.283125,
+0.806754
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.183125,
+0.538462,
+0.236875,
+0.78424
+],
+"group": false
+}
+]
+},
+{
+"id": "d67f9aeb2fed3cea",
+"split": "train",
+"title": "Hyderabad street scene",
+"author": "Ryan",
+"source": "https://www.flickr.com/photos/ryanready/6627582349",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.15125,
+0.307542,
+0.393125,
+0.989226
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0,
+0.272282,
+0.124375,
+0.804114
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.389375,
+0.264447,
+0.545625,
+0.999021
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.565,
+0.306562,
+0.7725,
+0.999021
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.5775,
+0.266405,
+0.660625,
+0.618022
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.696875,
+0.306562,
+0.7875,
+0.884427
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.753125,
+0.256611,
+0.798125,
+0.312439
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.775,
+0.260529,
+0.843125,
+0.565132
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.811875,
+0.20764,
+0.8875,
+0.589618
+],
+"group": false
+}
+],
+"points": [
+[
+0.0927,
+0.4703,
+"N"
+],
+[
+0.4394,
+0.4433,
+"N"
+],
+[
+0.676,
+0.5289,
+"N"
+],
+[
+0.9401,
+0.4606,
+"N"
+],
+[
+0.0649,
+0.6974,
+"N"
+],
+[
+0.3492,
+0.6212,
+"N"
+],
+[
+0.601,
+0.7591,
+"N"
+],
+[
+0.9441,
+0.766,
+"N"
+],
+[
+0.1617,
+0.9681,
+"N"
+],
+[
+0.4376,
+0.8713,
+"N"
+],
+[
+0.5643,
+0.9487,
+"D"
+],
+[
+0.9024,
+0.8497,
+"N"
+]
+],
+"markings": false,
+"autos": [
+[
+0.143,
+0.284,
+0.423,
+0.828
+],
+[
+0.465,
+0.265,
+0.578,
+0.631
+]
+]
+},
+{
+"id": "36d47d73f212e37f",
+"split": "train",
+"title": "Somewhere in Gujarat, India",
+"author": "Emmanuel DYAN",
+"source": "https://www.flickr.com/photos/emmanueldyan/5934217440",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.04625,
+0.314205,
+0.1825,
+0.889934
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.01875,
+0.184384,
+0.478125,
+0.748824
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.47875,
+0.468485,
+0.51,
+0.60301
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.491875,
+0.431797,
+0.57625,
+0.969896
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.539375,
+0.459078,
+0.56,
+0.536218
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.609375,
+0.481656,
+0.645625,
+0.549389
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.656875,
+0.476011,
+0.691875,
+0.599247
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.705625,
+0.476011,
+0.735,
+0.529633
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.793125,
+0.46096,
+0.83375,
+0.639699
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.8375,
+0.457197,
+0.865625,
+0.584196
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.906875,
+0.457197,
+0.949375,
+0.60301
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.436875,
+0.334901,
+0.5175,
+0.545626
+],
+"group": false
+}
+],
+"points": [
+[
+0.0422,
+0.4809,
+"N"
+],
+[
+0.4279,
+0.437,
+"N"
+],
+[
+0.6703,
+0.4867,
+"N"
+],
+[
+0.9256,
+0.4704,
+"N"
+],
+[
+0.1961,
+0.7794,
+"D"
+],
+[
+0.4584,
+0.7393,
+"D"
+],
+[
+0.596,
+0.6475,
+"N"
+],
+[
+0.8008,
+0.7249,
+"D"
+],
+[
+0.1649,
+0.8463,
+"D"
+],
+[
+0.3541,
+0.8709,
+"D"
+],
+[
+0.5823,
+0.9082,
+"?"
+],
+[
+0.7973,
+0.8385,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "ea195e62ce10aa5e",
+"split": "train",
+"title": "Auto Rickshaw",
+"author": "Terry Whalebone",
+"source": "https://www.flickr.com/photos/terry_wha/191593441",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.856875,
+0.155,
+0.978125,
+0.8775
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.05625,
+0.175833,
+0.16125,
+0.699167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.453125,
+0.2,
+0.56,
+0.555833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.571875,
+0.295833,
+0.685625,
+0.561667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.785,
+0.2275,
+0.884375,
+0.8125
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.951875,
+0.156667,
+0.999375,
+0.999167
+],
+"group": false
+}
+],
+"autos": [
+[
+0.131,
+0.234,
+0.867,
+0.919
+]
+]
+},
+{
+"id": "1905bdf8d680c04c",
+"split": "train",
+"title": "Air conditioned carriage, Ajmer - Delhi Shatabdi Express",
+"author": "John Haslam",
+"source": "https://www.flickr.com/photos/foxypar4/415365933",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.004375,
+0.555347,
+0.174375,
+0.946529
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.2375,
+0.498124,
+0.271875,
+0.571295
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.2875,
+0.474672,
+0.320625,
+0.521576
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.385,
+0.461538,
+0.405,
+0.496248
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.423125,
+0.446529,
+0.44625,
+0.472795
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.484375,
+0.454034,
+0.518125,
+0.507505
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.4875,
+0.515009,
+0.570625,
+0.63227
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.49625,
+0.338649,
+0.56125,
+0.507505
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.51,
+0.448405,
+0.534375,
+0.513133
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.55125,
+0.461538,
+0.595,
+0.545966
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.564375,
+0.373358,
+0.6,
+0.467167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.605,
+0.503752,
+0.70875,
+0.736398
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.6625,
+0.454034,
+0.70125,
+0.5
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.774375,
+0.513133,
+0.823125,
+0.584428
+],
+"group": false
+}
+]
+},
+{
+"id": "1bc734a3544f7178",
+"split": "train",
+"title": "Cow dodging Trucks Rajasthan",
+"author": "amanderson2",
+"source": "https://www.flickr.com/photos/amanderson/2414502607",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "cattle",
+"box": [
+0.563281,
+0.565625,
+0.800781,
+0.783333
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.763281,
+0.335417,
+0.996875,
+0.70625
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.0,
+0.415625,
+0.080469,
+0.622917
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.142969,
+0.464583,
+0.335156,
+0.597917
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.344531,
+0.475,
+0.377344,
+0.565625
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.379687,
+0.478125,
+0.403125,
+0.55625
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.455469,
+0.469792,
+0.514844,
+0.56875
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.546094,
+0.452083,
+0.602344,
+0.586458
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.617969,
+0.4875,
+0.664844,
+0.570833
+],
+"group": false
+},
+{
+"kind": "truck",
+"box": [
+0.659375,
+0.485417,
+0.758594,
+0.576042
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.0,
+0.0,
+0.999219,
+0.998958
+],
+"group": false
+}
+],
+"points": [
+[
+0.1029,
+0.4282,
+"N"
+],
+[
+0.3772,
+0.5145,
+"N"
+],
+[
+0.6679,
+0.5535,
+"N"
+],
+[
+0.844,
+0.5548,
+"N"
+],
+[
+0.0743,
+0.655,
+"?"
+],
+[
+0.4133,
+0.6847,
+"D"
+],
+[
+0.6238,
+0.7784,
+"D"
+],
+[
+0.8403,
+0.7498,
+"D"
+],
+[
+0.095,
+0.8561,
+"?"
+],
+[
+0.3917,
+0.9389,
+"N"
+],
+[
+0.6373,
+0.8693,
+"N"
+],
+[
+0.9146,
+0.8861,
+"N"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "b7d533397bc2ddef",
+"split": "train",
+"title": "An entire mural on the back of a lorry. #art #truck #lorryart #india",
+"author": "Satish Krishnamurthy",
+"source": "https://www.flickr.com/photos/unlistedsightings/8379504549",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": []
+},
+{
+"id": "ab6d3ca54372ff0e",
+"split": "train",
+"title": "Mandu (India) - \"Deep India\"",
+"author": "Carlos Felipe Pardo",
+"source": "https://www.flickr.com/photos/carlosfpardo/2620610781",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.54,
+0.312849,
+0.64375,
+0.532588
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.3375,
+0.430168,
+0.60125,
+0.877095
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.575,
+0.383613,
+0.77625,
+0.873371
+],
+"group": false
+}
+],
+"points": [
+[
+0.0658,
+0.4238,
+"N"
+],
+[
+0.3612,
+0.4335,
+"N"
+],
+[
+0.5912,
+0.4245,
+"N"
+],
+[
+0.9129,
+0.5483,
+"N"
+],
+[
+0.1557,
+0.7582,
+"D"
+],
+[
+0.4221,
+0.7542,
+"?"
+],
+[
+0.7094,
+0.7455,
+"N"
+],
+[
+0.8284,
+0.7497,
+"N"
+],
+[
+0.1042,
+0.9172,
+"D"
+],
+[
+0.4289,
+0.8454,
+"D"
+],
+[
+0.5431,
+0.9544,
+"D"
+],
+[
+0.8638,
+0.9509,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "099ca66a6e6c9311",
+"split": "train",
+"title": "Forest journey on bullock carts, India, ca. 1920 (IMP-CSCNWW33-OS16-86)",
+"author": "Ashley Van Haeften",
+"source": "https://www.flickr.com/photos/wikimediacommons/16415741647",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": []
+},
+{
+"id": "d1dc6c860363e6ce",
+"split": "train",
+"title": "India, desert (Rajasthan) : \" Land Cuiser \"",
+"author": "(vincent desjardins)",
+"source": "https://www.flickr.com/photos/endymion120/4874929906",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [],
+"points": [
+[
+0.17,
+0.47,
+"N"
+],
+[
+0.3909,
+0.4407,
+"N"
+],
+[
+0.5411,
+0.4968,
+"D"
+],
+[
+0.8665,
+0.4891,
+"?"
+],
+[
+0.2068,
+0.634,
+"?"
+],
+[
+0.3384,
+0.6554,
+"?"
+],
+[
+0.7115,
+0.6349,
+"?"
+],
+[
+0.855,
+0.685,
+"?"
+],
+[
+0.126,
+0.9293,
+"N"
+],
+[
+0.3754,
+0.9003,
+"N"
+],
+[
+0.6062,
+0.8644,
+"N"
+],
+[
+0.8649,
+0.9281,
+"N"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "3691232e81ec33c5",
+"split": "train",
+"title": "Gully cricket at Kochi",
+"author": "Nagarjun Kandukuru",
+"source": "https://www.flickr.com/photos/nagarjun/15647183400",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.610156,
+0.195,
+0.714844,
+0.38625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.130469,
+0.2775,
+0.386719,
+0.91625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.446094,
+0.13375,
+0.5,
+0.41625
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.461719,
+0.1825,
+0.53125,
+0.475
+],
+"group": false
+}
+]
+},
+{
+"id": "133cba1d1aa6f902",
+"split": "train",
+"title": "Ashok-Leyland Bus in Goa, India",
+"author": "Andrew Bone",
+"source": "https://www.flickr.com/photos/andreboeni/17018817397",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "bus",
+"box": [
+0.210625,
+0.462946,
+0.24,
+0.515096
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.33625,
+0.245197,
+0.720625,
+0.740165
+],
+"group": false
+}
+],
+"points": [
+[
+0.0597,
+0.4627,
+"N"
+],
+[
+0.4258,
+0.5337,
+"N"
+],
+[
+0.6201,
+0.4351,
+"N"
+],
+[
+0.7965,
+0.523,
+"N"
+],
+[
+0.1529,
+0.67,
+"N"
+],
+[
+0.4145,
+0.76,
+"D"
+],
+[
+0.5659,
+0.6859,
+"N"
+],
+[
+0.9563,
+0.7367,
+"N"
+],
+[
+0.0742,
+0.9032,
+"N"
+],
+[
+0.3114,
+0.8873,
+"D"
+],
+[
+0.619,
+0.9605,
+"D"
+],
+[
+0.9573,
+0.9536,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "06fd93c108a36a38",
+"split": "train",
+"title": "Leon trying to make it through a water crossing. #roadtrip #himalyas #helmetstories #royalenfield #motorcycle #motorcycling #ladakh #thunderbird #blog",
+"author": "Vir Nakai",
+"source": "https://www.flickr.com/photos/virnakai/7254679190",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.629085,
+0.415033,
+0.77451,
+0.573529
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.619281,
+0.444444,
+0.862745,
+0.594771
+],
+"group": false
+}
+]
+},
+{
+"id": "200ace8f494d051a",
+"split": "train",
+"title": "Bara Banki district, Uttar Pradesh, India",
+"author": "neiljs",
+"source": "https://www.flickr.com/photos/neiljs/5634027894",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "cattle",
+"box": [
+0.163125,
+0.4225,
+0.415,
+0.865
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.41125,
+0.15,
+0.621875,
+0.466667
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.495625,
+0.395833,
+0.70375,
+0.926667
+],
+"group": false
+}
+],
+"points": [
+[
+0.2114,
+0.5347,
+"N"
+],
+[
+0.3933,
+0.5204,
+"N"
+],
+[
+0.6754,
+0.4708,
+"N"
+],
+[
+0.845,
+0.4501,
+"N"
+],
+[
+0.0377,
+0.7171,
+"N"
+],
+[
+0.3579,
+0.7299,
+"N"
+],
+[
+0.544,
+0.7487,
+"?"
+],
+[
+0.9339,
+0.755,
+"N"
+],
+[
+0.1099,
+0.9017,
+"?"
+],
+[
+0.4106,
+0.8439,
+"?"
+],
+[
+0.6201,
+0.8604,
+"?"
+],
+[
+0.8508,
+0.9156,
+"N"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "e9f58d75e967b959",
+"split": "train",
+"title": "India - \" street atmosphere \" : Jaïpur (Rajasthan)",
+"author": "(vincent desjardins)",
+"source": "https://www.flickr.com/photos/endymion120/4874873190",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.043601,
+0.283644,
+0.157525,
+0.648033
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.0,
+0.364389,
+0.059072,
+0.503106
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.025316,
+0.430642,
+0.105485,
+0.6853
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.158931,
+0.345756,
+0.18706,
+0.455487
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.232068,
+0.360248,
+0.260197,
+0.453416
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.247539,
+0.391304,
+0.371308,
+0.521739
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.296765,
+0.453416,
+0.438819,
+0.662526
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.458509,
+0.530021,
+0.610408,
+0.807453
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.168776,
+0.296066,
+0.196906,
+0.449275
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.201125,
+0.306418,
+0.225035,
+0.445135
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.229255,
+0.296066,
+0.257384,
+0.416149
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.360056,
+0.296066,
+0.38256,
+0.378882
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.565401,
+0.291925,
+0.691983,
+0.598344
+],
+"group": false
+}
+]
+},
+{
+"id": "d99c15c543f0c695",
+"split": "train",
+"title": "Rickshaw ride in Varanasi",
+"author": "Matt Zimmerman",
+"source": "https://www.flickr.com/photos/16725630@N00/8527249370",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.68125,
+0.527205,
+0.81,
+0.905253
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.616875,
+0.458724,
+0.684375,
+0.641651
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0,
+0.084428,
+0.405,
+0.999062
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.193125,
+0.351782,
+0.290625,
+0.457786
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.293125,
+0.375235,
+0.4175,
+0.668856
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.4125,
+0.351782,
+0.45625,
+0.467167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.489375,
+0.361163,
+0.61625,
+0.730769
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.62375,
+0.346154,
+0.689375,
+0.594747
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.683125,
+0.334897,
+0.79375,
+0.814259
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.796875,
+0.305816,
+0.92125,
+0.586304
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.901875,
+0.327392,
+0.999375,
+0.825516
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.458125,
+0.34803,
+0.521875,
+0.469043
+],
+"group": false
+}
+],
+"points": [
+[
+0.102,
+0.5618,
+"N"
+],
+[
+0.3395,
+0.5175,
+"N"
+],
+[
+0.646,
+0.4279,
+"N"
+],
+[
+0.8611,
+0.5426,
+"N"
+],
+[
+0.0928,
+0.7344,
+"N"
+],
+[
+0.3098,
+0.78,
+"?"
+],
+[
+0.6663,
+0.6537,
+"?"
+],
+[
+0.9177,
+0.7257,
+"N"
+],
+[
+0.1381,
+0.909,
+"N"
+],
+[
+0.4537,
+0.8698,
+"D"
+],
+[
+0.5706,
+0.9055,
+"D"
+],
+[
+0.8283,
+0.9784,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "1e5563c560c4ade9",
+"split": "train",
+"title": "India - Delhi - 009 - cows hanging out on the road",
+"author": "McKay Savage",
+"source": "https://www.flickr.com/photos/mckaysavage/2129391055",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.396875,
+0.241667,
+0.438125,
+0.370833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.738125,
+0.245,
+0.84,
+0.729167
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.0,
+0.361667,
+0.463125,
+0.750833
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.6725,
+0.2925,
+0.956875,
+0.864167
+],
+"group": false
+}
+]
+},
+{
+"id": "fb2607761f6fbe9e",
+"split": "train",
+"title": "Fruit seller in Abids, Hyderabad",
+"author": "Heather Cowper",
+"source": "https://www.flickr.com/photos/heatheronhertravels/8402558969/",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.504375,
+0.055556,
+0.6275,
+0.314444
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.7425,
+0.29,
+0.96,
+0.877778
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.005625,
+0.017778,
+0.3,
+0.425556
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0,
+0.018889,
+0.049375,
+0.146667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0,
+0.233333,
+0.100625,
+0.998889
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0275,
+0.003333,
+0.06625,
+0.146667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.081875,
+0.0,
+0.1175,
+0.048889
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.22125,
+0.023333,
+0.236875,
+0.037778
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.26625,
+0.005556,
+0.304375,
+0.146667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.3125,
+0.021111,
+0.4675,
+0.998889
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.388125,
+0.096667,
+0.450625,
+0.222222
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.456875,
+0.085556,
+0.535,
+0.233333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.6225,
+0.094444,
+0.696875,
+0.181111
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.8925,
+0.035556,
+0.961875,
+0.253333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.92625,
+0.055556,
+0.999375,
+0.663333
+],
+"group": false
+}
+],
+"autos": [
+[
+0.298,
+0.029,
+0.605,
+0.502
+],
+[
+0.629,
+0.018,
+0.847,
+0.52
+]
+]
+},
+{
+"id": "37edfdc6946074d0",
+"split": "train",
+"title": "Jaipur, India",
+"author": "Russ Bowling",
+"source": "https://www.flickr.com/photos/robphoto/2929564166",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.015,
+0.158984,
+0.09625,
+0.475071
+],
+"group": false
+},
+{
+"kind": "cattle",
+"box": [
+0.320625,
+0.248354,
+0.520625,
+0.660395
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.074375,
+0.128881,
+0.999375,
+0.446849
+],
+"group": true
+},
+{
+"kind": "cattle",
+"box": [
+0.48875,
+0.225776,
+0.735,
+0.625588
+],
+"group": false
+}
+],
+"points": [
+[
+0.1284,
+0.5758,
+"D"
+],
+[
+0.378,
+0.5234,
+"N"
+],
+[
+0.6371,
+0.5775,
+"?"
+],
+[
+0.9351,
+0.4311,
+"N"
+],
+[
+0.1029,
+0.7641,
+"?"
+],
+[
+0.29,
+0.6935,
+"N"
+],
+[
+0.5477,
+0.7455,
+"N"
+],
+[
+0.9305,
+0.6834,
+"N"
+],
+[
+0.194,
+0.8601,
+"?"
+],
+[
+0.3305,
+0.9508,
+"?"
+],
+[
+0.6838,
+0.8757,
+"N"
+],
+[
+0.901,
+0.8898,
+"N"
+]
+],
+"markings": true,
+"autos": [
+[
+0.777,
+0.116,
+0.91,
+0.245
+]
+]
+},
+{
+"id": "4a445cee426cec99",
+"split": "train",
+"title": "India's version of a farmers' market",
+"author": "thotfulspot",
+"source": "https://www.flickr.com/photos/thotfulspot/407288531/",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.02125,
+0.6275,
+0.073125,
+0.6875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.156875,
+0.6275,
+0.2175,
+0.856667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.224375,
+0.645,
+0.28125,
+0.86
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.314375,
+0.643333,
+0.36,
+0.85
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.349375,
+0.61,
+0.386875,
+0.774167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.44,
+0.619167,
+0.47375,
+0.656667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.466875,
+0.6175,
+0.494375,
+0.656667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.496875,
+0.619167,
+0.540625,
+0.655
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.675,
+0.611667,
+0.700625,
+0.780833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.695625,
+0.61,
+0.726875,
+0.703333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.72125,
+0.6175,
+0.775625,
+0.746667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.82625,
+0.6275,
+0.875,
+0.703333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.86625,
+0.603333,
+0.995,
+0.698333
+],
+"group": true
+}
+],
+"autos": [
+[
+0.419,
+0.653,
+0.613,
+1
+]
+]
+},
+{
+"id": "13cf7b2fd6122cd7",
+"split": "train",
+"title": "Chatrapathi Shivaji Terminus - Mumbai",
+"author": "Noé Alfaro",
+"source": "https://www.flickr.com/photos/tico_manudo_postcards/10391412013/",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "bus",
+"box": [
+0.024429,
+0.655212,
+0.06383,
+0.705613
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.089835,
+0.643757,
+0.197006,
+0.731959
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.20725,
+0.654066,
+0.312057,
+0.739977
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.239559,
+0.726231,
+0.421592,
+0.846506
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.460993,
+0.783505,
+0.725768,
+0.957617
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.716312,
+0.721649,
+0.939322,
+0.819015
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.758077,
+0.804124,
+0.975571,
+0.949599
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.022065,
+0.731959,
+0.062254,
+0.783505
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.076438,
+0.922108,
+0.144996,
+0.9874
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.082742,
+0.731959,
+0.133176,
+0.775487
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.129236,
+0.743414,
+0.165485,
+0.796105
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.153664,
+0.775487,
+0.219858,
+0.816724
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.184397,
+0.736541,
+0.234043,
+0.796105
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.379827,
+0.849943,
+0.477541,
+0.917526
+],
+"group": false
+}
+]
+},
+{
+"id": "61fdfaa42961bd81",
+"split": "train",
+"title": "India - Kids - playing in the rickshaw - 01",
+"author": "McKay Savage",
+"source": "https://www.flickr.com/photos/mckaysavage/3014857721",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.84875,
+0.4275,
+0.940625,
+0.685833
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.879375,
+0.470833,
+0.999375,
+0.675833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.293125,
+0.379167,
+0.484375,
+0.999167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.37875,
+0.395833,
+0.476875,
+0.733333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.484375,
+0.4325,
+0.670625,
+0.891667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.495,
+0.411667,
+0.62375,
+0.809167
+],
+"group": false
+}
+],
+"autos": [
+[
+0.056,
+0.282,
+0.893,
+1
+]
+]
+},
+{
+"id": "cad2ff007e293586",
+"split": "train",
+"title": "Mumbai, India",
+"author": "Francisco Antunes",
+"source": "https://www.flickr.com/photos/vilavelosa/15495254830",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.0,
+0.614878,
+0.29625,
+0.997175
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.206875,
+0.451977,
+0.999375,
+0.999058
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.36875,
+0.142185,
+0.781875,
+0.999058
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.8675,
+0.451036,
+0.999375,
+0.715631
+],
+"group": false
+}
+]
+},
+{
+"id": "02058f62d09fd5b4",
+"split": "train",
+"title": "Mysore Road",
+"author": "Hrish Thota",
+"source": "https://www.flickr.com/photos/dhempe/7776682",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.1875,
+0.533333,
+0.360417,
+0.969444
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.416667,
+0.519444,
+0.614583,
+0.997222
+],
+"group": false
+}
+]
+},
+{
+"id": "eeb824867939c14a",
+"split": "train",
+"title": "Tour Bus 1 - Delhi",
+"author": "Rolling Okie",
+"source": "https://www.flickr.com/photos/27228302@N04/5375376402",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.805,
+0.6025,
+0.913125,
+0.974167
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.0,
+0.46,
+0.176875,
+0.718333
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.10375,
+0.2275,
+0.74,
+0.863333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.0,
+0.565833,
+0.053125,
+0.82
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.744375,
+0.606667,
+0.753125,
+0.665
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.753125,
+0.598333,
+0.76625,
+0.669167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.76625,
+0.596667,
+0.775,
+0.66
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.7725,
+0.575833,
+0.799375,
+0.713333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.7725,
+0.579167,
+0.836875,
+0.720833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.823125,
+0.593333,
+0.830625,
+0.6375
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.874375,
+0.6,
+0.8925,
+0.663333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.915625,
+0.6,
+0.936875,
+0.669167
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.930625,
+0.611667,
+0.96,
+0.653333
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.95,
+0.601667,
+0.999375,
+0.780833
+],
+"group": false
+}
+]
+},
+{
+"id": "e2abd6b4012d8bf9",
+"split": "train",
+"title": "Traffic in Bengaluru, India",
+"author": "Heather Cowper",
+"source": "https://www.flickr.com/photos/heatheronhertravels/15991439944",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.144375,
+0.420833,
+0.21,
+0.583333
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.4525,
+0.665,
+0.83125,
+0.9675
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.050625,
+0.45,
+0.13625,
+0.569167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.3275,
+0.405,
+0.37875,
+0.593333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.470625,
+0.438333,
+0.53,
+0.569167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.510625,
+0.4325,
+0.544375,
+0.579167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.80625,
+0.403333,
+0.899375,
+0.630833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.84125,
+0.405,
+0.955,
+0.620833
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.0,
+0.515833,
+0.12625,
+0.801667
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.081875,
+0.611667,
+0.426875,
+0.963333
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.215,
+0.558333,
+0.538125,
+0.999167
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.6075,
+0.775833,
+0.999375,
+0.9975
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.000625,
+0.418333,
+0.071875,
+0.494167
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.335,
+0.419167,
+0.516875,
+0.579167
+],
+"group": false
+}
+],
+"points": [
+[
+0.102,
+0.4691,
+"N"
+],
+[
+0.4517,
+0.5345,
+"N"
+],
+[
+0.5879,
+0.5212,
+"N"
+],
+[
+0.9595,
+0.5299,
+"N"
+],
+[
+0.1329,
+0.6676,
+"N"
+],
+[
+0.4442,
+0.6327,
+"N"
+],
+[
+0.6435,
+0.7556,
+"N"
+],
+[
+0.7914,
+0.7772,
+"N"
+],
+[
+0.1248,
+0.8308,
+"N"
+],
+[
+0.3175,
+0.9507,
+"D"
+],
+[
+0.5827,
+0.9494,
+"N"
+],
+[
+0.9504,
+0.9155,
+"N"
+]
+],
+"markings": false,
+"autos": [
+[
+0.468,
+0.406,
+0.672,
+0.641
+],
+[
+0.209,
+0.413,
+0.31,
+0.523
+],
+[
+0.065,
+0.426,
+0.143,
+0.516
+]
+]
+},
+{
+"id": "5b637e8ee967ed56",
+"split": "train",
+"title": "Hotel Taj Connemara, Chennai",
+"author": "Mark Fahey",
+"source": "https://www.flickr.com/photos/32265037@N08/6101518806",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": []
+},
+{
+"id": "0498d1305b95f74a",
+"split": "train",
+"title": "India's Rasoi - An Indian Kitchen Van",
+"author": "Paul Sableman",
+"source": "https://www.flickr.com/photos/pasa/8636585098",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.0,
+0.023333,
+0.943125,
+0.999167
+],
+"group": false
+}
+]
+},
+{
+"id": "8fe74d9a6af1bada",
+"split": "train",
+"title": "Auto-rickshaw",
+"author": "Sam Greenhalgh",
+"source": "https://www.flickr.com/photos/zapthedingbat/1800061188",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": []
+},
+{
+"id": "82776420604651f6",
+"split": "train",
+"title": "India -  \" Traffic \" : Agra (Uttar Pradesh) & Ajmer (RAJ)",
+"author": "(vincent desjardins)",
+"source": "https://www.flickr.com/photos/endymion120/4840190767",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "two-wheeler",
+"box": [
+0.6475,
+0.50079,
+0.93625,
+0.851501
+],
+"group": false
+},
+{
+"kind": "bus",
+"box": [
+0.505,
+0.251185,
+0.62375,
+0.396524
+],
+"group": false
+}
+]
+},
+{
+"id": "d7860e5f30b11c5b",
+"split": "train",
+"title": "Mère et ses enfants Bombay Inde 2004",
+"author": "Antoine Gouedard-Comte",
+"source": "https://www.flickr.com/photos/25368804@N06/2492519721",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.475625,
+0.085833,
+0.80625,
+0.809167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.125625,
+0.075,
+0.243125,
+0.331667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.260625,
+0.105,
+0.36625,
+0.419167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.33,
+0.055833,
+0.394375,
+0.255
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.3925,
+0.060833,
+0.453125,
+0.314167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.440625,
+0.0575,
+0.54625,
+0.355
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.55875,
+0.045,
+0.608125,
+0.1025
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.594375,
+0.04,
+0.6175,
+0.1025
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.6225,
+0.04,
+0.646875,
+0.1025
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.648125,
+0.038333,
+0.68,
+0.09
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.693125,
+0.02,
+0.900625,
+0.095
+],
+"group": true
+},
+{
+"kind": "person",
+"box": [
+0.805625,
+0.0575,
+0.864375,
+0.1875
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.261875,
+0.238333,
+0.47625,
+0.86
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.0,
+0.108333,
+0.43875,
+0.653333
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.0,
+0.053333,
+0.999375,
+0.301667
+],
+"group": true
+},
+{
+"kind": "car",
+"box": [
+0.70875,
+0.105,
+0.999375,
+0.563333
+],
+"group": false
+}
+]
+},
+{
+"id": "42fbbc2298597a7d",
+"split": "train",
+"title": "Manali street scene",
+"author": "Ryan",
+"source": "https://www.flickr.com/photos/ryanready/6327085407",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.24625,
+0.527914,
+0.331875,
+0.626836
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.35125,
+0.554358,
+0.383125,
+0.622919
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.3525,
+0.568071,
+0.43625,
+0.677767
+],
+"group": false
+}
+],
+"points": [
+[
+0.0402,
+0.448,
+"N"
+],
+[
+0.3579,
+0.4269,
+"N"
+],
+[
+0.541,
+0.4989,
+"N"
+],
+[
+0.9031,
+0.4644,
+"N"
+],
+[
+0.1046,
+0.6781,
+"N"
+],
+[
+0.4371,
+0.7102,
+"N"
+],
+[
+0.5493,
+0.7502,
+"N"
+],
+[
+0.8614,
+0.7408,
+"N"
+],
+[
+0.1305,
+0.9273,
+"?"
+],
+[
+0.3169,
+0.9633,
+"D"
+],
+[
+0.6065,
+0.9397,
+"D"
+],
+[
+0.7983,
+0.9402,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "015095b438aacec8",
+"split": "train",
+"title": "Shrinathji, Rajasthan - India",
+"author": "Emmanuel DYAN",
+"source": "https://www.flickr.com/photos/emmanueldyan/3417366333",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.159375,
+0.488333,
+0.253125,
+0.545
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.30375,
+0.503333,
+0.373125,
+0.545833
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.5225,
+0.5125,
+0.531875,
+0.533333
+],
+"group": false
+}
+],
+"points": [
+[
+0.1968,
+0.5474,
+"?"
+],
+[
+0.2905,
+0.5665,
+"N"
+],
+[
+0.5967,
+0.5066,
+"N"
+],
+[
+0.8093,
+0.475,
+"N"
+],
+[
+0.1015,
+0.6569,
+"D"
+],
+[
+0.2886,
+0.6332,
+"N"
+],
+[
+0.5469,
+0.6691,
+"D"
+],
+[
+0.8333,
+0.7348,
+"D"
+],
+[
+0.1245,
+0.8655,
+"D"
+],
+[
+0.352,
+0.8309,
+"D"
+],
+[
+0.5712,
+0.8993,
+"D"
+],
+[
+0.9073,
+0.879,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "7e74731a0f596baa",
+"split": "train",
+"title": "Streets of Bangalore",
+"author": "Dan Harrelson",
+"source": "https://www.flickr.com/photos/dharrels/8501805453",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.739375,
+0.6225,
+0.803125,
+0.834167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.368125,
+0.6375,
+0.488125,
+0.901667
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.38,
+0.54,
+0.4175,
+0.629167
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.409375,
+0.5275,
+0.425,
+0.593333
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.553125,
+0.625833,
+0.62125,
+0.8
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.753125,
+0.570833,
+0.7675,
+0.635833
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.783125,
+0.613333,
+0.829375,
+0.816667
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.638125,
+0.565833,
+0.71375,
+0.668333
+],
+"group": false
+}
+],
+"autos": [
+[
+0,
+0.578,
+0.185,
+0.745
+],
+[
+0.403,
+0.618,
+0.56,
+0.815
+]
+]
+},
+{
+"id": "1cb98483a2541ebe",
+"split": "train",
+"title": "Ready for take off.   #car #scrap #metal #mumbai #bombay #kalina #sclr #metal",
+"author": "Satish Krishnamurthy",
+"source": "https://www.flickr.com/photos/unlistedsightings/16599653966",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.107813,
+0.382812,
+0.917188,
+0.765625
+],
+"group": false
+}
+]
+},
+{
+"id": "8d104248ef96d0b9",
+"split": "train",
+"title": "mumbai",
+"author": "Indi Samarajiva",
+"source": "https://www.flickr.com/photos/indi/4381250008",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.293934,
+0.145712,
+0.699187,
+0.471274
+],
+"group": false
+},
+{
+"kind": "two-wheeler",
+"box": [
+0.660413,
+0.283097,
+0.974984,
+0.660283
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.285804,
+0.155704,
+0.711695,
+0.442964
+],
+"group": false
+}
+]
+},
+{
+"id": "5601099778e5c00d",
+"split": "train",
+"title": "Pune 2013",
+"author": "Dr EG",
+"source": "https://www.flickr.com/photos/dr_e_g/8569272884",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "mixed",
+"boxes": [
+{
+"kind": "bus",
+"box": [
+0.096623,
+0.0,
+0.999062,
+0.999375
+],
+"group": false
+}
+]
+},
+{
+"id": "d07e30434893de4a",
+"split": "train",
+"title": "005 - Kokata Cads (Kolkata)",
+"author": "dhaag23",
+"source": "https://www.flickr.com/photos/dhaag/4676762770",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "car",
+"box": [
+0.003125,
+0.387097,
+0.11375,
+0.700579
+],
+"group": true
+},
+{
+"kind": "car",
+"box": [
+0.50625,
+0.483044,
+0.8075,
+0.810587
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.02625,
+0.337469,
+0.21625,
+0.379653
+],
+"group": true
+},
+{
+"kind": "person",
+"box": [
+0.09625,
+0.383788,
+0.1175,
+0.476427
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.115,
+0.371381,
+0.18375,
+0.60794
+],
+"group": true
+},
+{
+"kind": "person",
+"box": [
+0.18125,
+0.396195,
+0.24125,
+0.650951
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.214375,
+0.379653,
+0.23375,
+0.438379
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.368125,
+0.349876,
+0.4325,
+0.424318
+],
+"group": true
+},
+{
+"kind": "person",
+"box": [
+0.368125,
+0.574028,
+0.593125,
+0.999173
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.646875,
+0.577337,
+0.7775,
+0.998346
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.756875,
+0.604632,
+0.90125,
+0.998346
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.13625,
+0.370554,
+0.19875,
+0.430108
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.23,
+0.401158,
+0.363125,
+0.520265
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.276875,
+0.358147,
+0.32625,
+0.407775
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.325,
+0.359802,
+0.37875,
+0.425145
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.503125,
+0.46981,
+0.795,
+0.814723
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.13,
+0.375517,
+0.1975,
+0.420182
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.2675,
+0.349049,
+0.2925,
+0.381307
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.274375,
+0.358974,
+0.33,
+0.405294
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.304375,
+0.349049,
+0.336875,
+0.384615
+],
+"group": false
+},
+{
+"kind": "car",
+"box": [
+0.3275,
+0.365591,
+0.376875,
+0.431762
+],
+"group": false
+}
+],
+"points": [
+[
+0.0537,
+0.4716,
+"N"
+],
+[
+0.3118,
+0.4996,
+"?"
+],
+[
+0.6238,
+0.5731,
+"N"
+],
+[
+0.9051,
+0.4356,
+"N"
+],
+[
+0.0873,
+0.7539,
+"D"
+],
+[
+0.3682,
+0.7544,
+"D"
+],
+[
+0.6441,
+0.6436,
+"N"
+],
+[
+0.9621,
+0.7251,
+"N"
+],
+[
+0.1029,
+0.914,
+"D"
+],
+[
+0.414,
+0.8349,
+"N"
+],
+[
+0.5392,
+0.9099,
+"D"
+],
+[
+0.8307,
+0.8355,
+"N"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "372034e1de17b458",
+"split": "train",
+"title": "Street cleaning in Bangalore",
+"author": "James Pratley",
+"source": "https://www.flickr.com/photos/jamespratley/482810619",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.41,
+0.304798,
+0.424375,
+0.369708
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.41125,
+0.317968,
+0.436875,
+0.389464
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.431875,
+0.299153,
+0.445,
+0.356538
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.438125,
+0.312324,
+0.45,
+0.381938
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.4525,
+0.316087,
+0.479375,
+0.387582
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.49625,
+0.301035,
+0.5175,
+0.393227
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.538125,
+0.297272,
+0.573125,
+0.391345
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.56,
+0.301035,
+0.57125,
+0.389464
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.574375,
+0.302916,
+0.6,
+0.39699
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.696875,
+0.288805,
+0.745625,
+0.398871
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.750625,
+0.285042,
+0.778125,
+0.43556
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.819375,
+0.279398,
+0.866875,
+0.43556
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.941875,
+0.271872,
+0.975,
+0.422389
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.97375,
+0.264346,
+0.999375,
+0.441204
+],
+"group": false
+}
+],
+"autos": [
+[
+0,
+0.333,
+0.292,
+0.915
+]
+]
+},
+{
+"id": "03b8c368e30cc1bc",
+"split": "train",
+"title": "Cochin street scene",
+"author": "Ryan",
+"source": "https://www.flickr.com/photos/ryanready/6274656783",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.24875,
+0.458252,
+0.271875,
+0.562136
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.26125,
+0.458252,
+0.269375,
+0.47767
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.281875,
+0.473786,
+0.328125,
+0.61165
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.31625,
+0.461165,
+0.326875,
+0.52233
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.328125,
+0.461165,
+0.338125,
+0.512621
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.336875,
+0.458252,
+0.344375,
+0.504854
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.345625,
+0.456311,
+0.3575,
+0.502913
+],
+"group": false
+},
+{
+"kind": "person",
+"box": [
+0.36375,
+0.450485,
+0.37125,
+0.496117
+],
+"group": false
+}
+],
+"points": [
+[
+0.1566,
+0.4241,
+"N"
+],
+[
+0.4403,
+0.4919,
+"N"
+],
+[
+0.5809,
+0.4212,
+"N"
+],
+[
+0.7967,
+0.4872,
+"N"
+],
+[
+0.1497,
+0.7134,
+"D"
+],
+[
+0.4216,
+0.7769,
+"D"
+],
+[
+0.6914,
+0.6404,
+"N"
+],
+[
+0.8031,
+0.7049,
+"N"
+],
+[
+0.2083,
+0.9522,
+"D"
+],
+[
+0.333,
+0.9097,
+"D"
+],
+[
+0.5525,
+0.9093,
+"N"
+],
+[
+0.8934,
+0.8504,
+"N"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "fe633d37de1d07db",
+"split": "train",
+"title": "Bangalore 2015",
+"author": "Sumit Sinha",
+"source": "https://www.flickr.com/photos/sumit_sinha/18484087275",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [],
+"points": [
+[
+0.0977,
+0.4738,
+"N"
+],
+[
+0.3287,
+0.4904,
+"N"
+],
+[
+0.6968,
+0.4968,
+"D"
+],
+[
+0.9206,
+0.4405,
+"N"
+],
+[
+0.1793,
+0.6611,
+"?"
+],
+[
+0.4463,
+0.6222,
+"D"
+],
+[
+0.5488,
+0.6371,
+"D"
+],
+[
+0.8613,
+0.6807,
+"D"
+],
+[
+0.0668,
+0.8852,
+"D"
+],
+[
+0.3664,
+0.8638,
+"D"
+],
+[
+0.7073,
+0.8991,
+"D"
+],
+[
+0.8634,
+0.9574,
+"D"
+]
+],
+"markings": true,
+"autos": []
+},
+{
+"id": "b3b05ae3d06cbd31",
+"split": "train",
+"title": "India 2001 McLeod Ganj - Dharamkote",
+"author": "Miran  Rijavec",
+"source": "https://www.flickr.com/photos/miran/80051764",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "road",
+"boxes": [],
+"points": [
+[
+0.1425,
+0.4462,
+"N"
+],
+[
+0.4165,
+0.4605,
+"N"
+],
+[
+0.6163,
+0.4318,
+"N"
+],
+[
+0.8532,
+0.5679,
+"N"
+],
+[
+0.0474,
+0.7102,
+"N"
+],
+[
+0.401,
+0.7105,
+"N"
+],
+[
+0.6297,
+0.6364,
+"N"
+],
+[
+0.8554,
+0.621,
+"N"
+],
+[
+0.0841,
+0.8811,
+"?"
+],
+[
+0.3507,
+0.9566,
+"D"
+],
+[
+0.6362,
+0.9553,
+"D"
+],
+[
+0.9334,
+0.8416,
+"D"
+]
+],
+"markings": false,
+"autos": []
+},
+{
+"id": "840342f6862336ca",
+"split": "validation",
+"title": "auto rickshaw",
+"author": "mattjkelley",
+"source": "https://www.flickr.com/photos/mattjkelley/3190468299",
+"license": "https://creativecommons.org/licenses/by/2.0/",
+"set": "autos",
+"boxes": [
+{
+"kind": "person",
+"box": [
+0.47345132,
+0.25221238,
+0.6238938,
+0.7123894
+],
+"group": false
+}
+],
+"autos": [
+[
+0.272,
+0.172,
+1,
+0.912
+]
+]
+}
+]

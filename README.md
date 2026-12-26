@@ -1,5 +1,7 @@
 # Unmarked Road Navigator
 
+Created by **hemu** ([@hemavardhanjuvvi](https://github.com/hemavardhanjuvvi))
+
 **Drive real Bengaluru roads with no usable lane markings, or let the car find its own way.**
 
 [![The car driving itself along MG Road](docs/images/game.jpg)](https://hemavardhan.itch.io/grand-traffic-auto-bengaluru)
@@ -10,6 +12,12 @@
 - **[Part 2: Koramangala, Jayanagar, Malleshwaram, Whitefield](https://hemavardhan.itch.io/grand-traffic-auto-bengaluru-south-east)**, 16 roads
 
 Free, nothing to install. Use Chrome on a computer; it has not been tested elsewhere. The first load is over 100 MB and can take a few minutes. Press M to switch between driving yourself and automatic.
+
+### ▶ Play the full-map version
+
+**[Drive seven whole areas of Bengaluru](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/game/)**, with connected streets. Pick any start and end on the map and let the car drive there, or race it yourself. The graphics are simpler than in the Unreal game, and it loads in seconds.
+
+Also playable: **[the simulation](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/)** and **[every earlier version](versions/README.md)**.
 
 **Read [the full story](docs/STORY.md)**: why it started, the research, what worked, what failed, and every version on the way.
 
@@ -28,14 +36,14 @@ The same planner has also been tried on real dashcam video:
 | Look at | What it is |
 |---|---|
 | [Unreal game](unreal/) | Source of the game above: 29 roads built from map data |
-| [Browser game](game/README.md) | A lighter 3D version that needs no Unreal, with a race between you and automatic |
+| [Browser game](game/README.md) | The full-map version: seven areas, and a race between you and automatic |
 | [Simulation](#run-it) | Drop a cow, a person or a pothole in front of the car and watch it cope |
 | [Real video](connect/README.md) | Seeing, predicting and planning joined up on Bengaluru dashcam clips |
 | [Photos](vision/README.md) | Finding unmarked roads and road users in ordinary photos |
 | [Trained prediction](model/README.md) | A small network trained on recorded traffic |
 | [Tough scenarios](scenarios/README.md) | 13 situations built to break it |
 | [The car](cad/README.md) | The Model Y in SolidWorks, with its camera layout |
-| [Earlier versions](versions/README.md) | The first simulation, first car, first 3D game and first Unreal pictures |
+| [Every version](versions/README.md) | Each step from the first simulation to the final game, with play links |
 | [Report](report/report.pdf) | The project in 19 pages |
 
 **What the tests show:** on 200 simulated roads, weighing many futures gave 6 close calls against 18 for a planner with only one guess. It was also slower, and it still hits things in the hardest cases. The numbers, good and bad, are [below](#results).

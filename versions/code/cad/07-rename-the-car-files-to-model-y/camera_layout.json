@@ -1,0 +1,112 @@
+{
+ "vehicle": {
+  "name": "Model_Y",
+  "length": 4.79,
+  "width": 1.92,
+  "height": 1.638,
+  "wheelbase": 2.89,
+  "track": 1.636,
+  "rear_overhang": 1.011,
+  "ground_clearance": 0.167,
+  "tyre_radius": 0.356
+ },
+ "frame": "metres and degrees; x forward, y left, z up; origin on the ground below the rear axle centre; yaw positive to the left, pitch positive up",
+ "cameras": [
+  {
+   "name": "front_main",
+   "x": 1.7,
+   "y": 0.035,
+   "z": 1.395,
+   "yaw": 0,
+   "pitch": 0,
+   "hfov": 50,
+   "vfov": 38.6,
+   "range": 150,
+   "mount": "windscreen, above the mirror"
+  },
+  {
+   "name": "front_wide",
+   "x": 1.7,
+   "y": -0.035,
+   "z": 1.395,
+   "yaw": 0,
+   "pitch": -5,
+   "hfov": 120,
+   "vfov": 90.0,
+   "range": 60,
+   "mount": "windscreen, above the mirror"
+  },
+  {
+   "name": "pillar_left",
+   "x": 1.01,
+   "y": 0.719,
+   "z": 1.33,
+   "yaw": 60,
+   "pitch": -5,
+   "hfov": 90,
+   "vfov": 73.7,
+   "range": 80,
+   "mount": "door pillar"
+  },
+  {
+   "name": "pillar_right",
+   "x": 1.01,
+   "y": -0.719,
+   "z": 1.33,
+   "yaw": -60,
+   "pitch": -5,
+   "hfov": 90,
+   "vfov": 73.7,
+   "range": 80,
+   "mount": "door pillar"
+  },
+  {
+   "name": "fender_left",
+   "x": 2.36,
+   "y": 0.94,
+   "z": 0.85,
+   "yaw": 130,
+   "pitch": -5,
+   "hfov": 90,
+   "vfov": 73.7,
+   "range": 100,
+   "mount": "front fender"
+  },
+  {
+   "name": "fender_right",
+   "x": 2.36,
+   "y": -0.94,
+   "z": 0.85,
+   "yaw": -130,
+   "pitch": -5,
+   "hfov": 90,
+   "vfov": 73.7,
+   "range": 100,
+   "mount": "front fender"
+  },
+  {
+   "name": "rear",
+   "x": -1.003,
+   "y": 0.0,
+   "z": 0.85,
+   "yaw": 180,
+   "pitch": -15,
+   "hfov": 150,
+   "vfov": 112.5,
+   "range": 50,
+   "mount": "above rear number plate"
+  },
+  {
+   "name": "front_bumper",
+   "x": 3.78,
+   "y": 0.0,
+   "z": 0.54,
+   "yaw": 0,
+   "pitch": -10,
+   "hfov": 120,
+   "vfov": 90.0,
+   "range": 60,
+   "mount": "front bumper"
+  }
+ ]
+}

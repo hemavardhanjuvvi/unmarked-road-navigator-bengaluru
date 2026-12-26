@@ -190,7 +190,5 @@ function start(saved) {
   if (wanted === 'learned') choose(wanted);
   requestAnimationFrame(frame);
 }
-const hot = window.claude?.hot;                            // only present on claude.ai
-hot?.snapshot?.(() => ({ ...state }));
-if (hot?.ready) hot.ready(start); else start(hot?.data);
+start();
 window.demo = { get sim() { return sim; }, renderer, state, setPlaying, draw, report };   // for the console and tests

@@ -1,0 +1,124 @@
+{
+ "vehicle": {
+  "name": "Navigator",
+  "length": 3.995,
+  "width": 1.8,
+  "height": 1.602,
+  "wheelbase": 2.5,
+  "track": 1.55,
+  "rear_overhang": 0.69,
+  "ground_clearance": 0.2,
+  "tyre_radius": 0.332
+ },
+ "frame": "metres and degrees; x forward, y left, z up; origin on the ground below the rear axle centre; yaw positive to the left, pitch positive up",
+ "cameras": [
+  {
+   "name": "front_narrow",
+   "x": 1.575,
+   "y": 0.05,
+   "z": 1.44,
+   "yaw": 0,
+   "pitch": 0,
+   "hfov": 35,
+   "vfov": 26.6,
+   "range": 250,
+   "mount": "windscreen"
+  },
+  {
+   "name": "front_main",
+   "x": 1.575,
+   "y": 0.0,
+   "z": 1.44,
+   "yaw": 0,
+   "pitch": 0,
+   "hfov": 50,
+   "vfov": 38.6,
+   "range": 150,
+   "mount": "windscreen"
+  },
+  {
+   "name": "front_wide",
+   "x": 1.575,
+   "y": -0.05,
+   "z": 1.44,
+   "yaw": 0,
+   "pitch": -5,
+   "hfov": 120,
+   "vfov": 90.0,
+   "range": 60,
+   "mount": "windscreen"
+  },
+  {
+   "name": "pillar_left",
+   "x": 0.95,
+   "y": 0.708,
+   "z": 1.35,
+   "yaw": 60,
+   "pitch": -5,
+   "hfov": 90,
+   "vfov": 73.7,
+   "range": 80,
+   "mount": "B-pillar"
+  },
+  {
+   "name": "pillar_right",
+   "x": 0.95,
+   "y": -0.708,
+   "z": 1.35,
+   "yaw": -60,
+   "pitch": -5,
+   "hfov": 90,
+   "vfov": 73.7,
+   "range": 80,
+   "mount": "B-pillar"
+  },
+  {
+   "name": "fender_left",
+   "x": 2.01,
+   "y": 0.908,
+   "z": 0.86,
+   "yaw": 130,
+   "pitch": -5,
+   "hfov": 90,
+   "vfov": 73.7,
+   "range": 100,
+   "mount": "front fender"
+  },
+  {
+   "name": "fender_right",
+   "x": 2.01,
+   "y": -0.908,
+   "z": 0.86,
+   "yaw": -130,
+   "pitch": -5,
+   "hfov": 90,
+   "vfov": 73.7,
+   "range": 100,
+   "mount": "front fender"
+  },
+  {
+   "name": "rear",
+   "x": -0.692,
+   "y": 0.0,
+   "z": 0.83,
+   "yaw": 180,
+   "pitch": -15,
+   "hfov": 150,
+   "vfov": 112.5,
+   "range": 50,
+   "mount": "above number plate"
+  },
+  {
+   "name": "front_bumper",
+   "x": 3.307,
+   "y": 0.0,
+   "z": 0.56,
+   "yaw": 0,
+   "pitch": -10,
+   "hfov": 120,
+   "vfov": 90.0,
+   "range": 60,
+   "mount": "front bumper"
+  }
+ ]
+}

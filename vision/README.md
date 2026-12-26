@@ -70,7 +70,7 @@ It also has no sense of distance, slope, potholes or water depth, and it looks a
 
 ## Limits of the test
 
-- The ground spots and auto boxes were labelled by Claude, by eye, not by a second person. The labels are in
+- The ground spots and auto boxes were labelled by an AI assistant, by eye, not by a second person. The labels are in
   [`eval/test_photos.json`](eval/test_photos.json) so anyone can check them.
 - The photos are travellers' pictures whose titles name an Indian place. Few were taken from a moving car.
 - 36 photos, 30 autos, 16 trucks and 29 cattle are small numbers.

@@ -1,0 +1,310 @@
+{
+ "clips": {
+  "t1": {
+   "gps_metres": 61.9,
+   "road_point_error_under_20m": 0.279,
+   "road_seen_m": 40.0,
+   "road_users": 21.7,
+   "touch_share": {
+    "foresight": 0.035,
+    "learned": 0.035,
+    "reactive": 0.035
+   },
+   "side_gap_m": 0.3,
+   "trained_miss_3s_moving": 5.9
+  },
+  "t2": {
+   "gps_metres": 138.3,
+   "road_point_error_under_20m": null,
+   "road_seen_m": 40.0,
+   "road_users": 1.7,
+   "touch_share": {
+    "foresight": 0.0,
+    "learned": 0.0,
+    "reactive": 0.0
+   },
+   "side_gap_m": 0.76,
+   "trained_miss_3s_moving": NaN
+  },
+  "t3": {
+   "gps_metres": 81.0,
+   "road_point_error_under_20m": 0.061,
+   "road_seen_m": 40.0,
+   "road_users": 15.5,
+   "touch_share": {
+    "foresight": 0.0,
+    "learned": 0.0,
+    "reactive": 0.0
+   },
+   "side_gap_m": 0.35,
+   "trained_miss_3s_moving": 10.87
+  },
+  "t4": {
+   "gps_metres": 76.7,
+   "road_point_error_under_20m": 0.106,
+   "road_seen_m": 20.0,
+   "road_users": 5.5,
+   "touch_share": {
+    "foresight": 0.0,
+    "learned": 0.0,
+    "reactive": 0.0
+   },
+   "side_gap_m": 1.33,
+   "trained_miss_3s_moving": 7.46
+  },
+  "t5": {
+   "gps_metres": 48.2,
+   "road_point_error_under_20m": 0.116,
+   "road_seen_m": 22.0,
+   "road_users": 2.4,
+   "touch_share": {
+    "foresight": 0.0,
+    "learned": 0.0,
+    "reactive": 0.0
+   },
+   "side_gap_m": 0.85,
+   "trained_miss_3s_moving": NaN
+  },
+  "t6": {
+   "gps_metres": 99.8,
+   "road_point_error_under_20m": null,
+   "road_seen_m": 18.0,
+   "road_users": 8.2,
+   "touch_share": {
+    "foresight": 0.0,
+    "learned": 0.0,
+    "reactive": 0.0
+   },
+   "side_gap_m": 1.08,
+   "trained_miss_3s_moving": 4.1
+  }
+ },
+ "distance": {
+  "8-12 m": {
+   "points": 114,
+   "bias": -0.037,
+   "typical_error": 0.09,
+   "worst_tenth": 0.24
+  },
+  "12-20 m": {
+   "points": 211,
+   "bias": -0.035,
+   "typical_error": 0.121,
+   "worst_tenth": 0.33
+  },
+  "20-30 m": {
+   "points": 160,
+   "bias": -0.203,
+   "typical_error": 0.283,
+   "worst_tenth": 0.436
+  }
+ },
+ "prediction": {
+  "moving vehicles, 1.5 s": {
+   "cases": 563,
+   "still": [
+    7.24,
+    6.09,
+    7.78
+   ],
+   "constant": [
+    2.39,
+    1.97,
+    2.82
+   ],
+   "foresight": [
+    2.47,
+    2.12,
+    2.97
+   ],
+   "learned": [
+    2.4,
+    2.0,
+    4.54
+   ],
+   "foresight_best": [
+    1.98,
+    1.43,
+    2.29
+   ],
+   "learned_best": [
+    0.94,
+    0.78,
+    2.01
+   ]
+  },
+  "people, 1.5 s": {
+   "cases": 383,
+   "still": [
+    3.09,
+    1.5,
+    3.68
+   ],
+   "constant": [
+    2.31,
+    1.55,
+    3.36
+   ],
+   "foresight": [
+    2.3,
+    1.55,
+    3.36
+   ],
+   "learned": [
+    2.3,
+    1.55,
+    3.5
+   ],
+   "foresight_best": [
+    2.25,
+    1.55,
+    3.2
+   ],
+   "learned_best": [
+    2.25,
+    1.55,
+    3.2
+   ]
+  },
+  "moving vehicles, 3.0 s": {
+   "cases": 395,
+   "still": [
+    14.07,
+    12.21,
+    15.02
+   ],
+   "constant": [
+    4.3,
+    3.71,
+    5.97
+   ],
+   "foresight": [
+    4.37,
+    3.96,
+    6.03
+   ],
+   "learned": [
+    5.05,
+    3.95,
+    9.45
+   ],
+   "foresight_best": [
+    3.72,
+    3.55,
+    3.97
+   ],
+   "learned_best": [
+    1.81,
+    1.6,
+    2.5
+   ]
+  },
+  "people, 3.0 s": {
+   "cases": 240,
+   "still": [
+    5.14,
+    1.7,
+    7.47
+   ],
+   "constant": [
+    4.44,
+    1.7,
+    4.98
+   ],
+   "foresight": [
+    4.45,
+    1.64,
+    5.12
+   ],
+   "learned": [
+    4.45,
+    1.7,
+    5.12
+   ],
+   "foresight_best": [
+    4.28,
+    1.7,
+    4.92
+   ],
+   "learned_best": [
+    4.28,
+    1.7,
+    4.92
+   ]
+  }
+ },
+ "path": {
+  "foresight": {
+   "moments": 511,
+   "touch_share": 0.006,
+   "road_ends_moments": 35,
+   "drives_past_road_end": 0.029,
+   "side_gap_to_driver_m": [
+    0.62,
+    0.38,
+    1.08
+   ],
+   "ahead_of_driver_after_3s_m": [
+    -4.62,
+    -7.33,
+    0.2
+   ],
+   "actions": {
+    "go": 0.1,
+    "left": 0.13,
+    "right": 0.11,
+    "slow": 0.3,
+    "brake": 0.34,
+    "wait": 0.02
+   }
+  },
+  "learned": {
+   "moments": 511,
+   "touch_share": 0.006,
+   "road_ends_moments": 35,
+   "drives_past_road_end": 0.029,
+   "side_gap_to_driver_m": [
+    0.66,
+    0.4,
+    1.01
+   ],
+   "ahead_of_driver_after_3s_m": [
+    -4.13,
+    -7.06,
+    0.18
+   ],
+   "actions": {
+    "go": 0.1,
+    "left": 0.17,
+    "right": 0.11,
+    "slow": 0.29,
+    "brake": 0.31,
+    "wait": 0.02
+   }
+  },
+  "reactive": {
+   "moments": 511,
+   "touch_share": 0.006,
+   "road_ends_moments": 35,
+   "drives_past_road_end": 0.029,
+   "side_gap_to_driver_m": [
+    0.64,
+    0.39,
+    1.06
+   ],
+   "ahead_of_driver_after_3s_m": [
+    -4.13,
+    -6.74,
+    0.35
+   ],
+   "actions": {
+    "go": 0.12,
+    "left": 0.14,
+    "right": 0.12,
+    "slow": 0.32,
+    "brake": 0.29,
+    "wait": 0.02
+   }
+  }
+ }
+}

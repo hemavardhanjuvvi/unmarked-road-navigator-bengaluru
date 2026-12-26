@@ -1,0 +1,117 @@
+{
+ "source": "Bengaluru Driving Dataset (Analgund et al., 2023), MIT licence, https://huggingface.co/datasets/AdityaNG/BengaluruDrivingDatasetRaw",
+ "clips": {
+  "s1": {
+   "role": "setup",
+   "recording": "1652937970859",
+   "start": 366.0,
+   "seconds": 20,
+   "calibrate_from": 228.0
+  },
+  "s2": {
+   "role": "setup",
+   "recording": "1653972957447",
+   "start": 118.0,
+   "seconds": 20,
+   "calibrate_from": 740.5
+  },
+  "t1": {
+   "role": "test",
+   "recording": "1654006195191",
+   "start": 1030.5,
+   "seconds": 20,
+   "calibrate_from": 79.5
+  },
+  "t2": {
+   "role": "test",
+   "recording": "1654007317545",
+   "start": 792.0,
+   "seconds": 20,
+   "calibrate_from": 468.5
+  },
+  "t3": {
+   "role": "test",
+   "recording": "1654493684259",
+   "start": 225.0,
+   "seconds": 20,
+   "calibrate_from": 782.0
+  },
+  "t4": {
+   "role": "test",
+   "recording": "1654507149598",
+   "start": 573.0,
+   "seconds": 20,
+   "calibrate_from": 832.5
+  },
+  "t5": {
+   "role": "test",
+   "recording": "1658384707877",
+   "start": 16.0,
+   "seconds": 20,
+   "calibrate_from": 131.5
+  },
+  "t6": {
+   "role": "test",
+   "recording": "1658384924059",
+   "start": 489.0,
+   "seconds": 20,
+   "calibrate_from": 80.0
+  },
+  "f1": {
+   "role": "fresh",
+   "recording": "1654006195191",
+   "start": 445.0,
+   "seconds": 20,
+   "calibrate_from": 79.5
+  },
+  "f2": {
+   "role": "fresh",
+   "recording": "1654493684259",
+   "start": 438.5,
+   "seconds": 20,
+   "calibrate_from": 782.0
+  },
+  "f3": {
+   "role": "fresh",
+   "recording": "1654507149598",
+   "start": 231.0,
+   "seconds": 20,
+   "calibrate_from": 832.5
+  },
+  "f4": {
+   "role": "fresh",
+   "recording": "1658384924059",
+   "start": 327.5,
+   "seconds": 20,
+   "calibrate_from": 80.0
+  },
+  "g1": {
+   "role": "fresh2",
+   "recording": "1654493684259",
+   "start": 611.0,
+   "seconds": 20,
+   "calibrate_from": 782.0
+  },
+  "g2": {
+   "role": "fresh2",
+   "recording": "1654507149598",
+   "start": 151.0,
+   "seconds": 20,
+   "calibrate_from": 832.5
+  },
+  "g3": {
+   "role": "fresh2",
+   "recording": "1658384924059",
+   "start": 41.0,
+   "seconds": 20,
+   "calibrate_from": 80.0
+  },
+  "g4": {
+   "role": "fresh2",
+   "recording": "1653972957447",
+   "start": 804.5,
+   "seconds": 20,
+   "calibrate_from": 740.5
+  }
+ }
+}

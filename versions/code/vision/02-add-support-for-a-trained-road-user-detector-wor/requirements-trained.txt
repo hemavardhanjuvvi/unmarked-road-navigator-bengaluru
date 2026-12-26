@@ -1,0 +1,5 @@
+# Only for detect.py --users. Run after requirements.txt, as a separate command, and again whenever
+# requirements.txt is reinstalled: groundingdino-py asks for supervision 0.6.0 and rfdetr for 0.34 or newer,
+# so pip refuses both at once and warns here. The demo does not use the part of groundingdino that needs it.
+rfdetr==1.14.0
+supervision==0.34.2

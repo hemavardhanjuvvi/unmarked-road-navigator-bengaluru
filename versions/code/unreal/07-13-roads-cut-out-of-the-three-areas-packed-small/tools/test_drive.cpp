@@ -1,0 +1,14 @@
+// Plays the Unreal game's rules without Unreal: g++ -std=c++17 -O2 test_drive.cpp -o test && ./test [first seed] [trips]
+#include "../Source/Unmarked/Drive.h"
+#include <cstdio>
+#include <cstdlib>
+using namespace unmarked;
+int main(int argc, char** argv) {
+	int bad = 0; auto check = [&](bool ok, const char* what) { std::printf("%s %s\n", ok ? "ok  " : "FAIL", what); bad += !ok; };
+	{ Drive g; while (!g.Arrived && g.Time < 120) g.Step(); std::printf("     empty road: %.0f s\n", g.Time); check(g.Arrived, "automatic drives the empty road to the end"); }
+	{ Drive g; g.SwitchTo(false); g.Hands.Gas = 1; for (int i = 0; i < 60; i++) g.Step(); check(g.Me.v > 9 && g.Me.v < 14, "gas for 3 s gives about 40 km/h"); g.Hands = {0, 1, 0, false}; for (int i = 0; i < 40; i++) g.Step(); check(g.Me.v < 0.5, "the brake stops it within 2 s"); for (int i = 0; i < 40; i++) g.Step(); check(g.Me.v < -1, "then the brake pedal reverses"); }
+	{ Drive g; g.SwitchTo(false); const double h = g.Me.heading; g.Hands = {0.4, 0, 1, false}; for (int i = 0; i < 30; i++) g.Step(); check(Wrap(g.Me.heading - h) > 0.02, "steering left turns left"); g.Hands.Gas = 1; for (int i = 0; i < 200; i++) g.Step(); check(std::isfinite(g.Me.x) && std::abs(g.Me.x) < 230 && std::abs(g.Me.y) < 100, "the kerb holds the car on the road"); }
+	{ Drive g; g.SwitchTo(false); g.Me.heading += 3; check(!g.SwitchTo(true) && !g.Auto, "automatic refuses a car facing backwards"); g.Me.heading -= 3; check(g.SwitchTo(true), "and takes one facing forwards"); }
+	int arrived = 0, bumps = 0; const int trips = std::atoi(argc > 2 ? argv[2] : "20"), from = std::atoi(argc > 1 ? argv[1] : "700"); for (int k = 0; k < trips; k++) { Drive g(12, from + k); while (!g.Arrived && g.Time < 150) g.Step(); arrived += g.Arrived; bumps += g.Bumps; }
+	std::printf("     12 others on the road: %d of %d arrived, %d touches\n", arrived, trips, bumps); return bad;
+}

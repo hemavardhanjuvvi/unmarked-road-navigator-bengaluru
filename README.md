@@ -1,6 +1,6 @@
 # Unmarked Road Navigator
 
-Created by **hemu** ([@hemavardhanjuvvi](https://github.com/hemavardhanjuvvi))
+Created by **Hemavardhan** ([@hemavardhanjuvvi](https://github.com/hemavardhanjuvvi))
 
 **Drive real Bengaluru roads with no usable lane markings, or let the car find its own way.**
 

@@ -4,54 +4,54 @@ Kept as they were, apart from wording and file names. The full account is in [th
 
 ## Simulation
 
-| Version | Made | What changed | Play |
+| Version | Made | Files | Play |
 |---|---|---|---|
-| [1-first-simulation](1-first-simulation/) | 25 Dec, 08:55 | The first car that drove an unmarked road | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/1-first-simulation/) |
-| [02-cow-fixes-and-tests](simulation/02-cow-fixes-and-tests/) | 25 Dec, 09:03 | Cow collisions fixed, first tests | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/02-cow-fixes-and-tests/) |
-| [03-layout-and-counting](simulation/03-layout-and-counting/) | 25 Dec, 09:14 | New layout and top view, contacts counted correctly | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/03-layout-and-counting/) |
-| [04-standoffs](simulation/04-standoffs/) | 25 Dec, 09:18 | The car gets out of standoffs: shuffles aside or rolls back | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/04-standoffs/) |
-| [05-tough-cases](simulation/05-tough-cases/) | 25 Dec, 09:37 | Fixes for the tough cases, close calls counted | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/05-tough-cases/) |
-| [06-cut-ins-and-cattle](simulation/06-cut-ins-and-cattle/) | 25 Dec, 10:20 | Reacts earlier to cut-ins, running cattle and crossing vehicles | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/06-cut-ins-and-cattle/) |
-| [07-trained-driver](simulation/07-trained-driver/) | 25 Dec, 10:45 | A third driver that uses the trained predictor | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/07-trained-driver/) |
-| [Current](../index.html) | 25 Dec, 12:10 | Slows down for potholes that are hard to see | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/) |
+| First simulation | 25 Dec, 08:55 | [Files](1-first-simulation/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/1-first-simulation/) |
+| Cow collisions fixed | 25 Dec, 09:03 | [Files](simulation/02-cow-fixes-and-tests/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/02-cow-fixes-and-tests/) |
+| New layout and top view | 25 Dec, 09:14 | [Files](simulation/03-layout-and-counting/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/03-layout-and-counting/) |
+| Car gets itself out of standoffs | 25 Dec, 09:18 | [Files](simulation/04-standoffs/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/04-standoffs/) |
+| Tough cases fixed | 25 Dec, 09:37 | [Files](simulation/05-tough-cases/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/05-tough-cases/) |
+| Reacts earlier to cut-ins and running cattle | 25 Dec, 10:20 | [Files](simulation/06-cut-ins-and-cattle/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/06-cut-ins-and-cattle/) |
+| Trained driver added | 25 Dec, 10:45 | [Files](simulation/07-trained-driver/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/07-trained-driver/) |
+| Gentler around hidden potholes (current) | 25 Dec, 12:10 | [Files](../index.html) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/) |
 
 ## Browser game
 
-| Version | Made | What changed | Play |
+| Version | Made | Files | Play |
 |---|---|---|---|
-| [3-first-3d-game](3-first-3d-game/game/README.md) | 25 Dec, 13:01 | The first 3D game, central Bengaluru only | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/3-first-3d-game/game/) |
-| [02-photo-surfaces](browser-game/02-photo-surfaces/) | 25 Dec, 13:23 | Photo surfaces and skies, automatic gives way to ambulances | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/02-photo-surfaces/game/) |
-| [03-drivers-seat](browser-game/03-drivers-seat/) | 25 Dec, 13:35 | Driver's seat view, evening light, game controller | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/03-drivers-seat/game/) |
-| [04-streets-rebuilt](browser-game/04-streets-rebuilt/) | 25 Dec, 13:54 | Streets rebuilt, with uneven speed breakers and the metro line | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/04-streets-rebuilt/game/) |
-| [05-majestic](browser-game/05-majestic/) | 25 Dec, 15:09 | Second area: Majestic and KR Market | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/05-majestic/game/) |
-| [06-indiranagar-first](browser-game/06-indiranagar-first/) | 25 Dec, 15:37 | Third area, first try: Indiranagar | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/06-indiranagar-first/game/) |
-| [07-indiranagar](browser-game/07-indiranagar/) | 25 Dec, 16:20 | Indiranagar finished, people and cattle stop walking into a standing car | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/07-indiranagar/game/) |
-| [08-cleaner-screen](browser-game/08-cleaner-screen/) | 25 Dec, 19:43 | Cleaner screen | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/08-cleaner-screen/game/) |
-| [09-mirrors](browser-game/09-mirrors/) | 25 Dec, 20:26 | The car's mirrors no longer shine | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/09-mirrors/game/) |
-| [10-koramangala](browser-game/10-koramangala/) | 26 Dec, 00:19 | Fourth area: Koramangala | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/10-koramangala/game/) |
-| [11-jayanagar](browser-game/11-jayanagar/) | 26 Dec, 02:43 | Fifth area: Jayanagar and the Green Line | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/11-jayanagar/game/) |
-| [Current](../game/README.md) | 26 Dec, 03:07 | All seven areas, with Malleshwaram and Whitefield | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/game/) |
+| First 3D game: central Bengaluru | 25 Dec, 13:01 | [Files](3-first-3d-game/game/README.md) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/3-first-3d-game/game/) |
+| Real photo surfaces, and automatic gives way to ambulances | 25 Dec, 13:23 | [Files](browser-game/02-photo-surfaces/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/02-photo-surfaces/game/) |
+| Driver's seat view and evening light | 25 Dec, 13:35 | [Files](browser-game/03-drivers-seat/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/03-drivers-seat/game/) |
+| Streets rebuilt, with speed breakers and the metro line | 25 Dec, 13:54 | [Files](browser-game/04-streets-rebuilt/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/04-streets-rebuilt/game/) |
+| Majestic and KR Market added | 25 Dec, 15:09 | [Files](browser-game/05-majestic/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/05-majestic/game/) |
+| Indiranagar, first try | 25 Dec, 15:37 | [Files](browser-game/06-indiranagar-first/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/06-indiranagar-first/game/) |
+| Indiranagar finished | 25 Dec, 16:20 | [Files](browser-game/07-indiranagar/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/07-indiranagar/game/) |
+| Cleaner screen | 25 Dec, 19:43 | [Files](browser-game/08-cleaner-screen/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/08-cleaner-screen/game/) |
+| Car mirrors fixed | 25 Dec, 20:26 | [Files](browser-game/09-mirrors/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/09-mirrors/game/) |
+| Koramangala added | 26 Dec, 00:19 | [Files](browser-game/10-koramangala/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/10-koramangala/game/) |
+| Jayanagar and the Green Line added | 26 Dec, 02:43 | [Files](browser-game/11-jayanagar/) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/browser-game/11-jayanagar/game/) |
+| Malleshwaram and Whitefield added: all seven areas (current) | 26 Dec, 03:07 | [Files](../game/README.md) | [Play](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/game/) |
 
-Versions 02 to 11 load maps, people, surfaces and photos from [`game/`](../game/), where those files are the same.
+The earlier versions, except the first, load maps, people, surfaces and photos from [`game/`](../game/), where those files are the same.
 
 ## Unreal game
 
 | Version | What it is | How to get it |
 |---|---|---|
-| Final | 29 roads, on itch.io | Play [part 1](https://hemavardhan.itch.io/grand-traffic-auto-bengaluru) and [part 2](https://hemavardhan.itch.io/grand-traffic-auto-bengaluru-south-east), source in [`unreal/`](../unreal/) |
-| [First project](4-first-unreal/project/) | MG Road as first exported for Unreal, 25 Dec | Unzip, then open `Unmarked.uproject` in Unreal 5.9 |
-| [First look](4-first-unreal/) | The first pictures, before real building and vehicle models | Pictures |
-| [On the way](4-first-unreal/progress/) | Pictures taken while the look was being improved | Pictures |
+| Grand Traffic Auto: Bengaluru | The final game, 29 roads | Play [part 1](https://hemavardhan.itch.io/grand-traffic-auto-bengaluru) and [part 2](https://hemavardhan.itch.io/grand-traffic-auto-bengaluru-south-east), source in [`unreal/`](../unreal/) |
+| [First Unreal project: MG Road](4-first-unreal/project/) | MG Road as first exported for Unreal, 25 Dec | Unzip, then open `Unmarked.uproject` in Unreal 5.9 |
+| [First Unreal pictures](4-first-unreal/) | The first pictures, before real building and vehicle models | Pictures |
+| [Unreal pictures on the way to the final look](4-first-unreal/progress/) | Pictures taken while the look was being improved | Pictures |
 | [Code, 39 states](code/unreal/) | Scripts and C++ source at every change | Text files |
 
 ## The car
 
 | Version | What it is |
 |---|---|
-| [First car](2-first-car/README.md) | An original small electric SUV with nine cameras |
+| [First car: a small electric SUV](2-first-car/README.md) | An original small electric SUV with nine cameras |
 | [Model Y, first shape](2-first-car/model-y-first-shape/) | STEP, STL, SolidWorks macro and pictures |
 | [Model Y, before the last fix](2-first-car/model-y-before-plate-fix/) | STEP and STL, before the number plate recess was corrected |
-| [Current](../cad/README.md) | The finished Model Y, with the SolidWorks part |
+| [Model Y, finished](../cad/README.md) | The finished Model Y, with the SolidWorks part |
 
 ## Everything else, state by state
 

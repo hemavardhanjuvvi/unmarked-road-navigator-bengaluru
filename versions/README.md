@@ -45,6 +45,25 @@ The earlier versions, except the first, load maps, people, surfaces and photos f
 | [Road data, 10 stages](unreal-road-data/) | The packed roads, cars and pictures before each later change | Copy the files into `unreal/Source_Assets/` with the matching code, then build with `Content/Python/build_street.py` |
 | [Code, 39 states](code/unreal/) | Scripts and C++ source at every change | Text files |
 
+### Downloads
+
+| File | Made | Size | Notes |
+|---|---|---|---|
+| [First look](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-1-first-look.zip) | 25 Dec | 153 MB | First browser build, old look. May crash at the start on some computers |
+| [MG Road with the new light](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-2-mg-road.zip) | 25 Dec | 136 MB | One road. May crash at the start on some computers |
+| [First 13 roads](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-3-first-13-roads.zip) | 25 Dec | 301 MB | May crash at the start on some computers |
+| [17 roads, Koramangala added](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-4-17-roads.zip) | 26 Dec | 349 MB | The crash at the start is fixed |
+| [All 29 roads, part 1](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-5-part1-13-roads.zip) | 26 Dec | 286 MB | MG Road, Majestic, Indiranagar |
+| [All 29 roads, part 2](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-5-part2-16-roads.zip) | 26 Dec | 318 MB | Koramangala, Jayanagar, Malleshwaram, Whitefield |
+| [Final, part 1](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-final-part1-13-roads.zip) | 26 Dec | 286 MB | The same as on itch.io |
+| [Final, part 2](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-final-part2-16-roads.zip) | 26 Dec | 318 MB | The same as on itch.io |
+| [Full Unreal project, with built levels](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-project.zip) | 26 Dec | 491 MB | Unzip and open in Unreal 5.9 |
+| [465 pictures from the work on the game](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/unreal-pictures.zip) | 26 Dec | 264 MB | Every road, tests, before and after |
+| [Build, test and training scripts, with results](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/pc-scripts-and-results.zip) | 26 Dec | 71 KB | Text files |
+| [Earlier car models](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/solidworks-earlier-versions.zip) | 26 Dec | 7 MB | STEP files, pictures and SolidWorks macros |
+
+To run a build, unzip it, then in this folder run `python3 serve_unreal.py FOLDER` (Windows: `py serve_unreal.py FOLDER`) and open <http://localhost:8080> in Chrome. SHA-256 sums are in [LIST.md](https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru/releases/download/unreal-builds/LIST.md).
+
 ## The car
 
 | Version | What it is |
@@ -86,5 +105,6 @@ The braking experiment that did not work is `code/connect/10-…` and [5-braking
 | The detector trained on those photos | The dataset gives no licence for sharing trained models | Train RF-DETR on the dataset, as described in [vision/](../vision/README.md) |
 | The predictor that also learned from Chennai traffic | That recording states no licence | Its code and results are in [`code/model/03-…`](code/model/). Get the recording from [its page](https://toledo.net.technion.ac.il/?p=387) and train again |
 | Raw dashcam video, and the demo videos before blurring | It shows faces and number plates, and belongs to its own project | `connect/fetch.py` gets it from the [Bengaluru Driving Dataset](https://huggingface.co/datasets/AdityaNG/BengaluruDrivingDatasetRaw) |
+| Six older SolidWorks part files | They store folder names of the computer they were made on | The same series is in the STEP files above |
 
 To run a version on your own computer, start `python3 -m http.server 8000` (Windows: `py -m http.server 8000`) in the top folder of the repository and open its folder under <http://localhost:8000/versions/>.

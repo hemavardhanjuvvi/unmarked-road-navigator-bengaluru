@@ -1,0 +1,36 @@
+{
+ "eight_cameras_public_layout@0.1m": {
+  "seen_within_3m_pct": 80.9,
+  "beside_car_within_1m_pct": 34.0,
+  "blind_ahead_of_bumper_m": 2.04
+ },
+ "eight_cameras_public_layout@0.5m": {
+  "seen_within_3m_pct": 89.6,
+  "beside_car_within_1m_pct": 58.2,
+  "blind_ahead_of_bumper_m": 0.94
+ },
+ "eight_cameras_public_layout@1.0m": {
+  "seen_within_3m_pct": 94.3,
+  "beside_car_within_1m_pct": 70.7,
+  "blind_ahead_of_bumper_m": 0
+ },
+ "nine_cameras_this_design@0.1m": {
+  "seen_within_3m_pct": 94.3,
+  "beside_car_within_1m_pct": 69.6,
+  "blind_ahead_of_bumper_m": 0.34
+ },
+ "nine_cameras_this_design@0.5m": {
+  "seen_within_3m_pct": 96.2,
+  "beside_car_within_1m_pct": 85.6,
+  "blind_ahead_of_bumper_m": 0
+ },
+ "nine_cameras_this_design@1.0m": {
+  "seen_within_3m_pct": 98.2,
+  "beside_car_within_1m_pct": 91.7,
+  "blind_ahead_of_bumper_m": 0
+ },
+ "ring_20m": {
+  "min_cameras": 1,
+  "two_or_more_pct": 79.0
+ }
+}

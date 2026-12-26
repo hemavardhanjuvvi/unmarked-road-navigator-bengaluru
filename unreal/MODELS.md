@@ -38,3 +38,5 @@ Downloaded from the Objaverse collection of Sketchfab models. All are under [CC 
 | house: brick | [Building Apartment 13](https://sketchfab.com/3d-models/c6ccc9af5b5c4a10b7b34964d9261c16) | LowlyPoly |
 
 The riders and drivers are Microsoft Rocketbox people (MIT, `game/people/LICENSE`), bent to sit. Air conditioners, roof tanks, planters and helmets are made by `tools/export_models.py`.
+
+The cut-down models are in [`models/`](models/), one `.glb` for each name in the table (`house:` names without the prefix, `modely.glb` is our car, `_far` files are simpler copies for the distance).

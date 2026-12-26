@@ -1,0 +1,406 @@
+{
+ "all": {
+  "examples": 96318,
+  "constant velocity": {
+   "mean": 1.812,
+   "final": 4.457,
+   "best_mean": 1.812,
+   "best_final": 4.457
+  },
+  "linear regression": {
+   "mean": 1.774,
+   "final": 4.437,
+   "best_mean": 1.774,
+   "best_final": 4.437
+  },
+  "hand-written rules": {
+   "mean": 1.826,
+   "final": 4.487,
+   "best_mean": 1.524,
+   "best_final": 3.679
+  },
+  "network": {
+   "mean": 1.386,
+   "final": 3.395,
+   "best_mean": 0.624,
+   "best_final": 1.308
+  }
+ },
+ "moving": {
+  "examples": 58136,
+  "constant velocity": {
+   "mean": 2.665,
+   "final": 6.474,
+   "best_mean": 2.665,
+   "best_final": 6.474
+  },
+  "linear regression": {
+   "mean": 2.377,
+   "final": 5.842,
+   "best_mean": 2.377,
+   "best_final": 5.842
+  },
+  "hand-written rules": {
+   "mean": 2.689,
+   "final": 6.525,
+   "best_mean": 2.209,
+   "best_final": 5.228
+  },
+  "network": {
+   "mean": 1.984,
+   "final": 4.786,
+   "best_mean": 0.889,
+   "best_final": 1.875
+  }
+ },
+ "standing": {
+  "examples": 38182,
+  "constant velocity": {
+   "mean": 0.514,
+   "final": 1.387,
+   "best_mean": 0.514,
+   "best_final": 1.387
+  },
+  "linear regression": {
+   "mean": 0.855,
+   "final": 2.297,
+   "best_mean": 0.855,
+   "best_final": 2.297
+  },
+  "hand-written rules": {
+   "mean": 0.512,
+   "final": 1.383,
+   "best_mean": 0.48,
+   "best_final": 1.319
+  },
+  "network": {
+   "mean": 0.477,
+   "final": 1.276,
+   "best_mean": 0.22,
+   "best_final": 0.445
+  }
+ },
+ "turning or swerving": {
+  "examples": 7815,
+  "constant velocity": {
+   "mean": 4.625,
+   "final": 11.676,
+   "best_mean": 4.625,
+   "best_final": 11.676
+  },
+  "linear regression": {
+   "mean": 3.708,
+   "final": 9.53,
+   "best_mean": 3.708,
+   "best_final": 9.53
+  },
+  "hand-written rules": {
+   "mean": 4.862,
+   "final": 12.185,
+   "best_mean": 3.975,
+   "best_final": 10.231
+  },
+  "network": {
+   "mean": 3.151,
+   "final": 7.847,
+   "best_mean": 1.782,
+   "best_final": 4.327
+  }
+ },
+ "moving motorbike": {
+  "examples": 15345,
+  "constant velocity": {
+   "mean": 3.052,
+   "final": 7.319,
+   "best_mean": 3.052,
+   "best_final": 7.319
+  },
+  "linear regression": {
+   "mean": 2.789,
+   "final": 6.782,
+   "best_mean": 2.789,
+   "best_final": 6.782
+  },
+  "hand-written rules": {
+   "mean": 3.087,
+   "final": 7.388,
+   "best_mean": 2.517,
+   "best_final": 5.886
+  },
+  "network": {
+   "mean": 2.538,
+   "final": 6.069,
+   "best_mean": 1.171,
+   "best_final": 2.466
+  }
+ },
+ "moving car": {
+  "examples": 37801,
+  "constant velocity": {
+   "mean": 2.572,
+   "final": 6.281,
+   "best_mean": 2.572,
+   "best_final": 6.281
+  },
+  "linear regression": {
+   "mean": 2.266,
+   "final": 5.595,
+   "best_mean": 2.266,
+   "best_final": 5.595
+  },
+  "hand-written rules": {
+   "mean": 2.593,
+   "final": 6.327,
+   "best_mean": 2.127,
+   "best_final": 5.054
+  },
+  "network": {
+   "mean": 1.806,
+   "final": 4.378,
+   "best_mean": 0.794,
+   "best_final": 1.675
+  }
+ },
+ "moving bus": {
+  "examples": 1435,
+  "constant velocity": {
+   "mean": 1.857,
+   "final": 4.54,
+   "best_mean": 1.857,
+   "best_final": 4.54
+  },
+  "linear regression": {
+   "mean": 1.731,
+   "final": 4.242,
+   "best_mean": 1.731,
+   "best_final": 4.242
+  },
+  "hand-written rules": {
+   "mean": 1.861,
+   "final": 4.55,
+   "best_mean": 1.671,
+   "best_final": 4.0
+  },
+  "network": {
+   "mean": 1.434,
+   "final": 3.414,
+   "best_mean": 0.634,
+   "best_final": 1.316
+  }
+ },
+ "moving truck": {
+  "examples": 3555,
+  "constant velocity": {
+   "mean": 2.311,
+   "final": 5.656,
+   "best_mean": 2.311,
+   "best_final": 5.656
+  },
+  "linear regression": {
+   "mean": 2.045,
+   "final": 5.055,
+   "best_mean": 2.045,
+   "best_final": 5.055
+  },
+  "hand-written rules": {
+   "mean": 2.335,
+   "final": 5.711,
+   "best_mean": 1.971,
+   "best_final": 4.738
+  },
+  "network": {
+   "mean": 1.707,
+   "final": 4.138,
+   "best_mean": 0.787,
+   "best_final": 1.682
+  }
+ },
+ "cut with 95% interval": {
+  "mean error cut vs constant velocity": [
+   0.235,
+   0.222,
+   0.247
+  ],
+  "final error cut vs constant velocity": [
+   0.238,
+   0.225,
+   0.251
+  ],
+  "mean error cut vs linear regression": [
+   0.218,
+   0.203,
+   0.234
+  ],
+  "final error cut vs linear regression": [
+   0.235,
+   0.217,
+   0.252
+  ],
+  "mean error cut vs hand-written rules": [
+   0.241,
+   0.228,
+   0.253
+  ],
+  "final error cut vs hand-written rules": [
+   0.243,
+   0.23,
+   0.256
+  ]
+ },
+ "calibration": [
+  {
+   "stated": 0.263,
+   "right": 0.251,
+   "n": 48350
+  },
+  {
+   "stated": 0.332,
+   "right": 0.312,
+   "n": 7963
+  },
+  {
+   "stated": 0.447,
+   "right": 0.466,
+   "n": 2445
+  },
+  {
+   "stated": 0.551,
+   "right": 0.617,
+   "n": 2378
+  },
+  {
+   "stated": 0.655,
+   "right": 0.718,
+   "n": 3452
+  },
+  {
+   "stated": 0.752,
+   "right": 0.792,
+   "n": 5421
+  },
+  {
+   "stated": 0.854,
+   "right": 0.865,
+   "n": 8439
+  },
+  {
+   "stated": 0.947,
+   "right": 0.94,
+   "n": 17870
+  }
+ ],
+ "sizes": {
+  "fit": 71333,
+  "validation": 6809,
+  "test": 96318,
+  "fit vehicles": 784,
+  "test vehicles": 982
+ },
+ "training": [
+  [
+   400,
+   2.560995101928711,
+   2.358085870742798
+  ],
+  [
+   800,
+   2.380237102508545,
+   2.2633020877838135
+  ],
+  [
+   1200,
+   2.100336790084839,
+   2.187000036239624
+  ],
+  [
+   1600,
+   2.150144577026367,
+   2.151238203048706
+  ],
+  [
+   2000,
+   2.0830416679382324,
+   2.0785529613494873
+  ],
+  [
+   2400,
+   2.233818769454956,
+   2.0667431354522705
+  ],
+  [
+   2800,
+   2.0826315879821777,
+   2.038907766342163
+  ],
+  [
+   3200,
+   2.2067244052886963,
+   2.04628849029541
+  ],
+  [
+   3600,
+   2.029043436050415,
+   2.020960569381714
+  ],
+  [
+   4000,
+   2.17116117477417,
+   2.0311779975891113
+  ],
+  [
+   4400,
+   2.0789265632629395,
+   2.0173118114471436
+  ],
+  [
+   4800,
+   2.024841070175171,
+   2.0134737491607666
+  ],
+  [
+   5200,
+   2.035296678543091,
+   2.006770610809326
+  ],
+  [
+   5600,
+   1.8946247100830078,
+   2.0069658756256104
+  ],
+  [
+   6000,
+   2.0825302600860596,
+   2.0059919357299805
+  ],
+  [
+   6400,
+   1.9748103618621826,
+   2.0020804405212402
+  ],
+  [
+   6800,
+   2.0471854209899902,
+   2.00201416015625
+  ],
+  [
+   7200,
+   1.994520902633667,
+   2.0013434886932373
+  ],
+  [
+   7600,
+   2.186347484588623,
+   1.9989633560180664
+  ],
+  [
+   8000,
+   2.032170295715332,
+   1.9979032278060913
+  ],
+  [
+   8359,
+   1.9812644720077515,
+   1.9976757764816284
+  ]
+ ]
+}

@@ -1,0 +1,175 @@
+"""Builds roads of the game in Unreal from Source_Assets, which tools/pack_road.py makes.
+In the editor: Tools > Execute Python Script, or  -ExecutePythonScript="build_street.py ChurchStreet KRMarket"   (no name: MGRoad; all: every road)
+Safe to run again: it replaces what it made before. Pictures and the car are shared by all roads, and made once."""
+import math, os, sys, tempfile, unreal
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import roadfile
+
+SOURCE = os.path.join(unreal.Paths.convert_relative_path_to_full(unreal.Paths.project_dir()), 'Source_Assets'); ROOT = '/Game/Bengaluru'
+assets, tools, mats = unreal.EditorAssetLibrary, unreal.AssetToolsHelpers.get_asset_tools(), unreal.MaterialEditingLibrary
+actors = unreal.get_editor_subsystem(unreal.EditorActorSubsystem); levels = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
+P = unreal.MaterialProperty
+
+LAMPS = {'car_03': (2.2, 2.4, 2.6), 'car_04': (0.5, 0.0, 0.0), 'car_06': (0.05, 0.3, 0.1)}     # headlights, rear light bar, screen
+PLASTER, PAVING = 'T_plaster', 'T_paving'     # filled in by shared(): the pictures used by place on the map
+
+
+def load_files(paths, folder):
+    tasks = []
+    for p in paths:
+        t = unreal.AssetImportTask(); t.filename = p; t.destination_path = folder; t.automated = True; t.replace_existing = True; t.save = False; tasks.append(t)
+    tools.import_asset_tasks(tasks)
+    return [a for t in tasks for a in t.imported_object_paths]
+
+
+def textures(docs):
+    """Imports the pictures these roads need, and finds the two that are laid by place on the map."""
+    global PLASTER, PAVING
+    folder = os.path.join(SOURCE, 'textures'); need = sorted({m[k] for d in docs for m in d['materials'] for k in ('map', 'normalMap', 'glowMap') if m[k]})
+    new = [f for f in need if not assets.does_asset_exist(f'{ROOT}/Textures/{os.path.splitext(f)[0]}')]
+    load_files([os.path.join(folder, f) for f in new], f'{ROOT}/Textures')
+    for f in new:
+        t = unreal.load_asset(f'{ROOT}/Textures/{os.path.splitext(f)[0]}')
+        if t and os.path.splitext(f)[0].endswith('_n'):
+            t.set_editor_property('compression_settings', unreal.TextureCompressionSettings.TC_NORMALMAP); t.set_editor_property('srgb', False)
+            t.set_editor_property('flip_green_channel', True)              # the browser's bumps point the other way
+    named = {m['source']: m for d in docs for m in d['materials'] if m['source']}
+    PLASTER, PAVING = named.get('plaster.webp'), named.get('paving.webp')
+
+
+def material(m, home):
+    path = f"{home}/Materials/M_{m['name']}"
+    if assets.does_asset_exist(path): assets.delete_asset(path)
+    a = tools.create_asset(f"M_{m['name']}", f'{home}/Materials', unreal.Material, unreal.MaterialFactoryNew())
+    node = lambda kind, x, y: mats.create_material_expression(a, kind, x, y)
+    a.set_editor_property('two_sided', bool(m['twoSided']))
+
+    def picture(file, y, kind=None):
+        s = node(unreal.MaterialExpressionTextureSample, -900, y); s.set_editor_property('texture', unreal.load_asset(f'{ROOT}/Textures/{os.path.splitext(file)[0]}'))
+        if kind: s.set_editor_property('sampler_type', kind)
+        if m.get('repeat') and m['repeat'] != [1, 1]:
+            c = node(unreal.MaterialExpressionTextureCoordinate, -1150, y); c.set_editor_property('u_tiling', m['repeat'][0]); c.set_editor_property('v_tiling', m['repeat'][1])
+            mats.connect_material_expressions(c, '', s, 'UVs')
+        return s
+
+    def times(p, po, q, qo, y):
+        x = node(unreal.MaterialExpressionMultiply, -500, y); mats.connect_material_expressions(p, po, x, 'A'); mats.connect_material_expressions(q, qo, x, 'B'); return x
+
+    def number(v, prop, y, name):
+        n = node(unreal.MaterialExpressionScalarParameter, -500, y); n.set_editor_property('parameter_name', name); n.set_editor_property('default_value', v)
+        mats.connect_material_property(n, '', prop); return n
+
+    paint = node(unreal.MaterialExpressionVertexColor, -900, -200)
+    tint = node(unreal.MaterialExpressionVectorParameter, -900, -400); tint.set_editor_property('parameter_name', 'Tint'); tint.set_editor_property('default_value', unreal.LinearColor(*m['colour'], 1))
+    colour = times(paint, '', tint, '', -300); base = None
+    if m['map']:
+        base = picture(m['map'], 0); colour = times(colour, '', base, 'RGB', -150)
+        if m['cutout']:
+            a.set_editor_property('blend_mode', unreal.BlendMode.BLEND_MASKED); a.set_editor_property('opacity_mask_clip_value', m['cutout']); mats.connect_material_property(base, 'A', P.MP_OPACITY_MASK)
+    if PLASTER and not m['map'] and m['name'].startswith('street') and m['roughness'] > 0.8 and min(m['colour']) == 1:                                                  # weathered concrete over the flat colour, laid by place because there is no unwrapping
+        s = node(unreal.MaterialExpressionTextureSample, -900, 200); s.set_editor_property('texture', unreal.load_asset(f"{ROOT}/Textures/{os.path.splitext(PLASTER['map'])[0]}"))
+        w = node(unreal.MaterialExpressionWorldPosition, -1700, 200); d = node(unreal.MaterialExpressionDivide, -1550, 200); d.set_editor_property('const_b', 350.0); mats.connect_material_expressions(w, '', d, 'A')
+        def one(axis, y):
+            k = node(unreal.MaterialExpressionComponentMask, -1400, y)
+            for q in 'rgba': k.set_editor_property(q, q == axis)
+            mats.connect_material_expressions(d, '', k, ''); return k
+        def plus(a_, b_, y): q = node(unreal.MaterialExpressionAdd, -1250, y); mats.connect_material_expressions(a_, '', q, 'A'); mats.connect_material_expressions(b_, '', q, 'B'); return q
+        y_ = one('g', 300); uv = node(unreal.MaterialExpressionAppendVector, -1100, 200); mats.connect_material_expressions(plus(one('r', 200), y_, 200), '', uv, 'A'); mats.connect_material_expressions(plus(y_, one('b', 400), 350), '', uv, 'B')
+        mats.connect_material_expressions(uv, '', s, 'UVs'); colour = times(colour, '', s, 'RGB', 100)
+    mats.connect_material_property(colour, '', P.MP_BASE_COLOR)
+    if m['name'] in LAMPS:
+        lamp = node(unreal.MaterialExpressionConstant3Vector, -500, 1300); lamp.set_editor_property('constant', unreal.LinearColor(*LAMPS[m['name']], 1)); mats.connect_material_property(lamp, '', P.MP_EMISSIVE_COLOR)
+    if m['normalMap']: mats.connect_material_property(picture(m['normalMap'], 300, unreal.MaterialSamplerType.SAMPLERTYPE_NORMAL), 'RGB', P.MP_NORMAL)
+    number(m['roughness'], P.MP_ROUGHNESS, 500, 'Roughness'); number(m['metalness'], P.MP_METALLIC, 600, 'Metal')
+    if m['glow']:                                                          # shop signs and lit windows: "Glow" is 0 by day
+        glow = picture(m['glowMap'], 800) if m['glowMap'] else base
+        g = node(unreal.MaterialExpressionScalarParameter, -900, 1000); g.set_editor_property('parameter_name', 'Glow'); g.set_editor_property('default_value', 0.0)
+        mats.connect_material_property(times(glow, 'RGB', g, '', 900), '', P.MP_EMISSIVE_COLOR)
+    if m['name'] == 'car_00':                                              # lacquer over the paint
+        a.set_editor_property('shading_model', unreal.MaterialShadingModel.MSM_CLEAR_COAT)
+        number(1.0, P.MP_CUSTOM_DATA0, 1100, 'Lacquer'); number(0.04, P.MP_CUSTOM_DATA1, 1200, 'LacquerRoughness')
+    mats.recompile_material(a)
+    return a
+
+
+def meshes(name, home):
+    """Imports one packed file; gives its description and its meshes by name."""
+    with tempfile.TemporaryDirectory() as t:
+        glb = os.path.join(t, f'{name}.glb'); doc = roadfile.write_glb(os.path.join(SOURCE, f'{name}.road'), glb); load_files([glb], f'{home}/Meshes')
+    found = {}
+    for p in assets.list_assets(f'{home}/Meshes', recursive=True):
+        a = unreal.load_asset(p.split('.')[0])
+        if isinstance(a, unreal.StaticMesh): found[next((m['name'] for m in doc['materials'] if m['name'] in a.get_name()), a.get_name())] = a
+    made = {m['name']: material(m, home) for m in doc['materials']}
+    for key, mesh in found.items():
+        if key in made: mesh.set_material(0, made[key])
+        else: unreal.log_warning(f'No material for {key}')
+    return doc, found
+
+
+def car():
+    """The car is made once; other roads take it as it is."""
+    home = f'{ROOT}/Car'; old = [unreal.load_asset(p.split('.')[0]) for p in assets.list_assets(home, recursive=True)] if assets.does_directory_exist(home) else []
+    return {a.get_name(): a for a in old if isinstance(a, unreal.StaticMesh)} or meshes('Car', home)[1]
+
+
+def empty_level(path):
+    if not assets.does_asset_exist(path): levels.new_level(path); return
+    levels.load_level(path)                                                # new_level will not replace one, so empty it
+    for a in actors.get_all_level_actors(): actors.destroy_actor(a)
+
+
+def build(name, parts):
+    home, level = f'{ROOT}/Roads/{name}', f'{ROOT}/{name}'; empty_level(level); doc, street = meshes(name, home); x, y, heading = doc['start']
+    for key, mesh in street.items():
+        mesh.get_editor_property('body_setup').set_editor_property('collision_trace_flag', unreal.CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE)
+        actor = actors.spawn_actor_from_object(mesh, unreal.Vector(0, 0, 0)); actor.set_actor_label(key); actor.set_folder_path('Street')
+    for key, mesh in parts.items():                                         # on the left of the road, where the drive begins; the game's car gathers these
+        actor = actors.spawn_actor_from_object(mesh, unreal.Vector(0, 0, 0)); actor.set_actor_label(key); actor.set_folder_path('Car'); actor.tags = ['Car']; actor.root_component.set_mobility(unreal.ComponentMobility.MOVABLE)
+        actor.set_actor_location_and_rotation(unreal.Vector(100 * (x - math.sin(heading) * 1.5), -100 * (y + math.cos(heading) * 1.5), 0), unreal.Rotator(roll=0, pitch=0, yaw=-math.degrees(heading)), False, True)
+    ground = actors.spawn_actor_from_object(unreal.load_asset('/Engine/BasicShapes/Plane'), unreal.Vector(0, 0, -14)); ground.set_actor_scale3d(unreal.Vector(4000, 4000, 1)); ground.set_actor_label('Ground'); ground.static_mesh_component.set_material(0, unreal.load_asset(f'{ROOT}/Materials/M_paving') or paving())
+    light(); levels.save_current_level(); assets.save_directory(ROOT); unreal.log(f'{name} is built')
+
+
+def main():
+    names = sys.argv[1:] or ['MGRoad']
+    if names == ['all']: names = sorted(f[:-5] for f in os.listdir(SOURCE) if f.endswith('.road') and f != 'Car.road')
+    textures([roadfile.read(os.path.join(SOURCE, f'{n}.road'))[0] for n in names]); parts = car()
+    for n in names: build(n, parts)
+    unreal.log('All roads are built')
+
+
+def paving():
+    """Paving for the plots between the buildings, laid by place on the map so that it keeps its size on the big plane."""
+    path = f'{ROOT}/Materials/M_paving'
+    if assets.does_asset_exist(path): assets.delete_asset(path)
+    a = tools.create_asset('M_paving', f'{ROOT}/Materials', unreal.Material, unreal.MaterialFactoryNew()); node = lambda kind, x, y: mats.create_material_expression(a, kind, x, y)
+    where = node(unreal.MaterialExpressionWorldPosition, -1300, 0); flat = node(unreal.MaterialExpressionComponentMask, -1100, 0); size = node(unreal.MaterialExpressionDivide, -900, 0)
+    for k in 'rgba': flat.set_editor_property(k, k in 'rg')
+    size.set_editor_property('const_b', 300.0); mats.connect_material_expressions(where, '', flat, ''); mats.connect_material_expressions(flat, '', size, 'A')
+    for name, kind, prop in ((PAVING['map'], None, P.MP_BASE_COLOR), (PAVING['normalMap'], unreal.MaterialSamplerType.SAMPLERTYPE_NORMAL, P.MP_NORMAL)):
+        t = node(unreal.MaterialExpressionTextureSample, -600, 0 if kind is None else 300); t.set_editor_property('texture', unreal.load_asset(f'{ROOT}/Textures/{os.path.splitext(name)[0]}'))
+        if kind: t.set_editor_property('sampler_type', kind)
+        mats.connect_material_expressions(size, '', t, 'UVs'); mats.connect_material_property(t, 'RGB', prop)
+    rough = node(unreal.MaterialExpressionConstant, -300, 500); rough.set_editor_property('r', 0.95); mats.connect_material_property(rough, '', P.MP_ROUGHNESS)
+    mats.recompile_material(a)
+    return a
+
+
+def light():
+    """Clear afternoon sun and a bright sky, with a fixed camera exposure so that shade stays readable. For the browser: no Lumen."""
+    put = lambda kind, z=1000: actors.spawn_actor_from_class(kind, unreal.Vector(0, 0, z))
+    sun = put(unreal.DirectionalLight); sun.set_actor_rotation(unreal.Rotator(roll=0, pitch=-43, yaw=-128), False); c = sun.light_component; c.set_mobility(unreal.ComponentMobility.MOVABLE)
+    for k, v in dict(intensity=6.0, atmosphere_sun_light=True, use_temperature=True, temperature=5900.0, dynamic_shadow_distance_movable_light=12000.0, dynamic_shadow_cascades=3).items(): c.set_editor_property(k, v)
+    put(unreal.SkyAtmosphere); put(unreal.VolumetricCloud)
+    sky = put(unreal.SkyLight).light_component; sky.set_mobility(unreal.ComponentMobility.MOVABLE)
+    for k, v in dict(real_time_capture=True, intensity=1.8, light_color=unreal.Color(r=255, g=238, b=216, a=255), lower_hemisphere_is_black=False, lower_hemisphere_color=unreal.LinearColor(0.16, 0.14, 0.12, 1)).items(): sky.set_editor_property(k, v)
+    fog = put(unreal.ExponentialHeightFog, 0).component; fog.set_editor_property('fog_density', 0.02); fog.set_editor_property('enable_volumetric_fog', False)
+    post = put(unreal.PostProcessVolume); post.set_editor_property('unbound', True); s = post.get_editor_property('settings')
+    for k, v in dict(auto_exposure_method=unreal.AutoExposureMethod.AEM_MANUAL, auto_exposure_apply_physical_camera_exposure=False, auto_exposure_bias=0.3, bloom_intensity=0.4, vignette_intensity=0.25, motion_blur_amount=0.2, ambient_occlusion_intensity=0.7,
+                     dynamic_global_illumination_method=unreal.DynamicGlobalIlluminationMethod.NONE, reflection_method=unreal.ReflectionMethod.SCREEN_SPACE).items():
+        s.set_editor_property(f'override_{k}', True); s.set_editor_property(k, v)
+    post.set_editor_property('settings', s)
+
+
+main()

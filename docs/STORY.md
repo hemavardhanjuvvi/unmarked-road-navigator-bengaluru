@@ -1,6 +1,6 @@
 # The story: from an empty folder to a playable Bengaluru
 
-*December 2026. Results are linked to the folder that measured them, including the ones that went badly.*
+*By hemu ([@hemavardhanjuvvi](https://github.com/hemavardhanjuvvi)), December 2026. Results are linked to the folder that measured them, including the ones that went badly.*
 
 ## Why
 
@@ -94,7 +94,7 @@ A detector was then trained on 6,317 photos from the India Driving Dataset. It n
 
 The planner then got a real city. The [browser game](../game/README.md) builds streets from OpenStreetMap, with rash traffic, cattle, dogs, ambulances, the metro, uneven speed breakers, and police who can be paid a fine or a bribe. You can drive, let the car drive, or race it on the same trip.
 
-It started with [MG Road and Cubbon Park](../versions/3-first-3d-game/game/README.md) and grew to seven areas: Majestic and KR Market, Indiranagar, Koramangala, Jayanagar, Malleshwaram and Whitefield.
+It started with [MG Road and Cubbon Park](../versions/3-first-3d-game/game/README.md) and grew to seven areas: Majestic and KR Market, Indiranagar, Koramangala, Jayanagar, Malleshwaram and Whitefield. [Play it](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/game/), or [any earlier version](../versions/README.md).
 
 An early version crashed on 9 of 40 dry trips. After the fixes, on fresh trips in the first three areas:
 
@@ -147,5 +147,3 @@ This is simulation and recorded video. A real car would also need live perceptio
 - **City:** [OpenStreetMap](https://www.openstreetmap.org/copyright), [Overture Maps](https://overturemaps.org), [Panoramax](https://panoramax.fr) street photos.
 - **Game art:** [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), [Poly Haven](https://polyhaven.com), [ambientCG](https://ambientcg.com), and the Sketchfab authors in [MODELS.md](../unreal/MODELS.md).
 - **Unreal in a browser:** [Epic's guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project-for-webassembly).
-
-The project was built with [Claude](https://claude.ai), working from the owner's goals and decisions.

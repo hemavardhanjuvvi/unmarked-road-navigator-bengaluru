@@ -1,0 +1,3 @@
+*.bas text eol=crlf
+*.step -text
+*.stl binary

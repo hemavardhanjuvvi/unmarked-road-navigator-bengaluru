@@ -43,11 +43,19 @@ Free, nothing to install. Use Chrome on a computer; it has not been tested elsew
 7. [Trained driver added](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/versions/simulation/07-trained-driver/)
 8. [Gentler around hidden potholes (current)](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/)
 
+**On real Bengaluru video, from first to latest**
+
+1. [First complete system: seeing, predicting and planning](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/connected_demo.mp4)
+2. [Autos found by the trained detector](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/connected_demo_trained.mp4)
+3. [Better road edges](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/road_edge_fix.mp4)
+4. [Turning at junctions](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/turning_demo.mp4)
+
 **Other versions, to look at or download**
 
 - [First Unreal project: MG Road](versions/4-first-unreal/project/)
 - [First Unreal pictures](versions/4-first-unreal/)
 - [Unreal pictures on the way to the final look](versions/4-first-unreal/progress/)
+- [Unreal road files, 10 stages](versions/unreal-road-data/)
 - [First car: a small electric SUV](versions/2-first-car/README.md)
 - [Model Y, first shape](versions/2-first-car/model-y-first-shape/)
 - [Model Y, before the last fix](versions/2-first-car/model-y-before-plate-fix/)
@@ -68,7 +76,7 @@ The same planner has also been tried on real dashcam video:
 
 ![The system reading a real street in Bengaluru](docs/images/road.webp)
 
-*Green is the path it would take, orange the road edges, white where others may go. The car in the video was driven by a person. Footage: [Bengaluru Driving Dataset](https://huggingface.co/datasets/AdityaNG/BengaluruDrivingDatasetRaw) (MIT).*
+*Green is the path it would take, orange the road edges, white where others may go. The car in the video was driven by a person. Footage: [Bengaluru Driving Dataset](https://huggingface.co/datasets/AdityaNG/BengaluruDrivingDatasetRaw) (MIT).* **[Watch the videos](connect/README.md#videos)**
 
 | Look at | What it is |
 |---|---|

@@ -42,6 +42,7 @@ The earlier versions, except the first, load maps, people, surfaces and photos f
 | [First Unreal project: MG Road](4-first-unreal/project/) | MG Road as first exported for Unreal, 25 Dec | Unzip, then open `Unmarked.uproject` in Unreal 5.9 |
 | [First Unreal pictures](4-first-unreal/) | The first pictures, before real building and vehicle models | Pictures |
 | [Unreal pictures on the way to the final look](4-first-unreal/progress/) | Pictures taken while the look was being improved | Pictures |
+| [Road data, 10 stages](unreal-road-data/) | The packed roads, cars and pictures before each later change | Copy the files into `unreal/Source_Assets/` with the matching code, then build with `Content/Python/build_street.py` |
 | [Code, 39 states](code/unreal/) | Scripts and C++ source at every change | Text files |
 
 ## The car
@@ -52,6 +53,15 @@ The earlier versions, except the first, load maps, people, surfaces and photos f
 | [Model Y, first shape](2-first-car/model-y-first-shape/) | STEP, STL, SolidWorks macro and pictures |
 | [Model Y, before the last fix](2-first-car/model-y-before-plate-fix/) | STEP and STL, before the number plate recess was corrected |
 | [Model Y, finished](../cad/README.md) | The finished Model Y, with the SolidWorks part |
+
+## Real video
+
+| Version | Video |
+|---|---|
+| First complete system | [Watch](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/connected_demo.mp4) |
+| With the trained detector | [Watch](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/connected_demo_trained.mp4) |
+| Better road edges | [Watch](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/road_edge_fix.mp4) |
+| Turning at junctions | [Watch](https://hemavardhanjuvvi.github.io/unmarked-road-navigator-bengaluru/connect/videos/turning_demo.mp4) |
 
 ## Everything else, state by state
 
@@ -75,6 +85,6 @@ The braking experiment that did not work is `code/connect/10-…` and [5-braking
 | Photos from the India Driving Dataset | Its terms do not allow passing them on | Register at [insaan.iiit.ac.in](https://insaan.iiit.ac.in/datasets/) |
 | The detector trained on those photos | The dataset gives no licence for sharing trained models | Train RF-DETR on the dataset, as described in [vision/](../vision/README.md) |
 | The predictor that also learned from Chennai traffic | That recording states no licence | Its code and results are in [`code/model/03-…`](code/model/). Get the recording from [its page](https://toledo.net.technion.ac.il/?p=387) and train again |
-| Raw dashcam video | Large, and it belongs to its own project | `connect/fetch.py` gets it from the [Bengaluru Driving Dataset](https://huggingface.co/datasets/AdityaNG/BengaluruDrivingDatasetRaw) |
+| Raw dashcam video, and the demo videos before blurring | It shows faces and number plates, and belongs to its own project | `connect/fetch.py` gets it from the [Bengaluru Driving Dataset](https://huggingface.co/datasets/AdityaNG/BengaluruDrivingDatasetRaw) |
 
 To run a version on your own computer, start `python3 -m http.server 8000` (Windows: `py -m http.server 8000`) in the top folder of the repository and open its folder under <http://localhost:8000/versions/>.

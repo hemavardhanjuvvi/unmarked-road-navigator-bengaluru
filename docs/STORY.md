@@ -1,6 +1,6 @@
 # The story: from an empty folder to a playable Bengaluru
 
-*By hemu ([@hemavardhanjuvvi](https://github.com/hemavardhanjuvvi)), December 2026. Results are linked to the folder that measured them, including the ones that went badly.*
+*By Hemavardhan ([@hemavardhanjuvvi](https://github.com/hemavardhanjuvvi)), December 2026. Results are linked to the folder that measured them, including the ones that went badly.*
 
 ## Why
 

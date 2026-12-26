@@ -1,0 +1,12 @@
+<section id="training-gap" data-transition="fade">
+<h2>A network trained in Europe misreads Indian roads</h2>
+<p style="margin-top:12px">Same network, same 16 labels. The score is mean overlap with the correct labels.</p>
+<div style="display:flex;flex-direction:column;gap:40px;margin-top:56px">
+<div style="display:flex;align-items:center;gap:32px"><p style="width:560px;color:#2B1A14">Trained on Cityscapes, tested on Cityscapes</p><div style="width:912px;height:120px;background:#C9A78A"></div><p style="font-size:60px;font-weight:700;color:#2B1A14">76%</p></div>
+<div style="display:flex;align-items:center;gap:32px"><p style="width:560px;color:#2B1A14"><b>Trained on Cityscapes, tested in India</b></p><div style="width:408px;height:120px;background:#8E3B20"></div><p style="font-size:60px;font-weight:700;color:#8E3B20">34%</p></div>
+<div style="display:flex;align-items:center;gap:32px"><p style="width:560px;color:#2B1A14">Trained in India, tested in India</p><div style="width:840px;height:120px;background:#C9A78A"></div><p style="font-size:60px;font-weight:700;color:#2B1A14">70%</p></div>
+</div>
+<p style="margin-top:56px;width:1560px">The dataset’s authors also found that the lanes traffic uses need not match the paint on the road.</p>
+<p class="src">Source: Varma et al., India Driving Dataset, WACV 2019, Table 3 (DRN-D-38 network)</p>
+<aside>Cityscapes is a well-known set of European street images. The India Driving Dataset was recorded around Hyderabad and Bangalore. The network was the same in all three rows, so the gap comes from the training images.</aside>
+</section>

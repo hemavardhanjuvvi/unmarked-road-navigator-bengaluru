@@ -1,0 +1,14 @@
+<section id="photos" data-transition="fade">
+<h2>It finds the road in photos, but misnames autos</h2>
+<div style="display:flex;gap:56px;margin-top:40px;align-items:flex-start">
+<div style="width:900px"><img src="/_blob/27c86e38f3e806b74bbb4fc596f8a3b3" alt="A narrow street with a cow walking ahead. The street is coloured green, its edges purple, and the cow, motorbikes and people have boxes" style="width:900px;height:602px;object-fit:cover">
+<p style="font-size:30px;margin-top:16px">Green is road a car could use. Purple is taken for pavement.</p></div>
+<div style="width:708px;display:flex;flex-direction:column;gap:32px">
+<div><p style="font-size:72px;line-height:1;color:#125E96"><b>91%</b></p><p style="margin-top:12px">of 388 test spots judged correctly as drivable or not. An existing model got 93%, too close to call.</p></div>
+<div><p style="font-size:72px;line-height:1;color:#125E96"><b>85%</b></p><p style="margin-top:12px">of 392 people found, and 93% of 29 cattle</p></div>
+<div><p style="font-size:72px;line-height:1;color:#8E3B20"><b>13 of 30</b></p><p style="margin-top:12px">auto-rickshaws named correctly</p></div>
+</div>
+</div>
+<p class="src">Our test on 100 Open Images V7 photos, ready-made models. Photo: Selmer van Alten, CC BY 2.0, colours and boxes added.</p>
+<aside>This is a separate tool and is not connected to the driving demo yet. Nothing was trained: it joins DeepLabv3 for the ground and Grounding DINO for the road users. Guessing that the lower 40 percent of a photo is road scores 70 percent. An ordinary detector, YOLOX-s, found 70 percent of the people, but our tool also drew more person boxes that match no label, 410 against 145. It put a box on 28 of the 30 autos, but its word for them cannot be trusted. The test is small, was labelled by one labeller, the AI assistant Claude, and uses travel photos and not dashcam video.</aside>
+</section>

@@ -1,0 +1,11 @@
+<section id="loop" class="sand" data-transition="fade">
+<h2>How the car decides, every 0.15 seconds</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:32px;margin-top:64px">
+<div style="background:#FFFAF2;border-radius:20px;padding:36px 32px"><p style="font-size:60px;font-weight:700;line-height:1;color:#8E3B20">1</p><h3 style="font-size:48px;margin-top:20px">See</h3><p style="font-size:40px;margin-top:20px">Road edges and road users up to 60 m ahead, with errors. Anything behind a bus stays unseen.</p></div>
+<div style="background:#125E96;border-radius:20px;padding:36px 32px"><p style="font-size:60px;font-weight:700;line-height:1;color:#FBEBD3">2</p><h3 style="font-size:48px;margin-top:20px;color:#FFFAF2">Imagine</h3><p style="font-size:40px;margin-top:20px;color:#FFFAF2">A few guesses for each road user over 4.5 s. Bayes’ rule favours guesses that match its movement.</p></div>
+<div style="background:#125E96;border-radius:20px;padding:36px 32px"><p style="font-size:60px;font-weight:700;line-height:1;color:#FBEBD3">3</p><h3 style="font-size:48px;margin-top:20px;color:#FFFAF2">Choose</h3><p style="font-size:40px;margin-top:20px;color:#FFFAF2">One first move of 0.9 s, scored against up to 12 futures. Then a separate plan for each.</p></div>
+<div style="background:#FFFAF2;border-radius:20px;padding:36px 32px"><p style="font-size:60px;font-weight:700;line-height:1;color:#8E3B20">4</p><h3 style="font-size:48px;margin-top:20px">Drive</h3><p style="font-size:40px;margin-top:20px">Steer and brake within the car’s limits, then look again.</p></div>
+</div>
+<p style="font-size:44px;color:#2B1A14;margin-top:56px;width:1560px">There is no lane anywhere in this loop. The car may use the full width of the road.</p>
+<aside>Steps two and three are the heart of the project. In step two, the starting probabilities are set by hand. For example, an auto-rickshaw starts with a 14 percent chance of stopping suddenly. The default driver has not been trained on data. A trained one can be switched on in the demo.</aside>
+</section>

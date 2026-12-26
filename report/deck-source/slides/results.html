@@ -1,0 +1,14 @@
+<section id="results" data-transition="fade">
+<h2>Thinking ahead cut close calls, but drove slower</h2>
+<table style="margin-top:48px;width:1664px;font-size:44px">
+<tr><th style="width:48%">200 random roads, 60 s each</th><th style="width:26%">Many futures</th><th style="width:26%">One future</th></tr>
+<tr><td>Times the car hit a road user</td><td>1</td><td>3</td></tr>
+<tr><td>Close calls</td><td><b>6</b></td><td>18</td></tr>
+<tr><td>Average speed</td><td>12.8 km/h</td><td><b>15.1 km/h</b></td></tr>
+<tr><td>Time standing still</td><td>22%</td><td><b>17%</b></td></tr>
+<tr><td>Hard braking per km</td><td>8.2</td><td><b>5.5</b></td></tr>
+</table>
+<p style="font-size:40px;color:#2B1A14;margin-top:44px;width:1660px">“One future” is the same car, but it expects everyone to carry on as they are. A close call is coming within 0.4 m at more than 15 km/h.</p>
+<p class="src">Our simulation, commit 20a4dfd, seeds 9000 to 9199. Clearly better value in bold.</p>
+<aside>Do not claim fewer collisions here: 1 against 3 is too few to say which driver is safer. What changed is the margin, with a third as many close calls. The cost is 15 percent less speed, more standing still and more hard braking. A later change makes the car drive gently after it notices a pothole late. On 100 other roads it cut potholes hit above 15 km/h from 19 to 3, and speed from 13.7 to 12.6 km/h. These are results in our own simulation, not on a real road.</aside>
+</section>

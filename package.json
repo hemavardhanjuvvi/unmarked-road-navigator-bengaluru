@@ -1,0 +1,16 @@
+{
+  "name": "unmarked-road-navigator-bengaluru",
+  "version": "0.1.0",
+  "description": "Simulation of a car that drives unmarked Indian roads by weighing several predicted futures. Simulation only.",
+  "private": true,
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js model/*.test.js",
+    "benchmark": "node scripts/benchmark.js",
+    "start": "python3 -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

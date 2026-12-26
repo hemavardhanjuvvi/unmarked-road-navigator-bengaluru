@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unmarked road navigator</title>
+<meta name="claude:search" content="A driving simulation of a self-driving car on an Indian road with no lane markings. The car predicts several futures for autos, bikes, cattle and pedestrians and picks a safe path. You can drop obstacles in its way, change traffic and compare two drivers. 3D road scene in terracotta and blue.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="stage" aria-label="Driving view">
+    <canvas id="view" role="img" aria-label="A white car driving along an unmarked road among Indian traffic, with its predictions drawn on the road"></canvas>
+    <div id="speed"><b id="kmh">0</b> km/h</div>
+    <p id="toast" role="status"></p>
+    <div id="transport">
+      <button id="play">Pause</button>
+      <button id="new">New road</button>
+      <button id="camera">From above</button>
+    </div>
+  </section>
+  <aside>
+    <h1>Unmarked road navigator</h1>
+    <div id="thinking">
+      <p id="now" aria-live="off"></p>
+      <p id="about"></p>
+      <div id="belief"></div>
+    </div>
+
+    <fieldset>
+      <legend>How the car thinks ahead</legend>
+      <div class="pair modes">
+        <label><input type="radio" name="mode" id="mode-foresight" value="foresight" checked><span>Many futures</span></label>
+        <label><input type="radio" name="mode" id="mode-learned" value="learned"><span>Trained</span></label>
+        <label><input type="radio" name="mode" id="mode-reactive" value="reactive"><span>One future</span></label>
+      </div>
+      <p class="hint" id="mode-hint"></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Put something in its way</legend>
+      <div class="tools">
+        <button data-drop="cow" aria-pressed="false">Cow</button>
+        <button data-drop="pedestrian" aria-pressed="false">Person</button>
+        <button data-drop="auto" aria-pressed="false">Parked auto</button>
+        <button data-drop="pothole" aria-pressed="false">Pothole</button>
+      </div>
+      <p class="hint" id="drop-hint">Pick one, then tap the road.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend><label for="traffic">Traffic</label></legend>
+      <input type="range" id="traffic" min="0" max="1.6" step="0.1" value="1">
+      <label class="check"><input type="checkbox" id="layers" checked> Show what the car sees and expects</label>
+    </fieldset>
+
+    <dl>
+      <div><dt>Driven</dt><dd id="km">0 m</dd></div>
+      <div><dt>Plans weighed each time</dt><dd id="tried">0</dd></div>
+      <div><dt>Times it hit someone</dt><dd id="hits">0</dd></div>
+      <div><dt>Times someone ran into it</dt><dd id="struck">0</dd></div>
+    </dl>
+    <p class="hint" id="contact-hint">Someone ran into it means the car was standing still or was hit from behind.</p>
+
+    <p class="key"><i class="blue"></i>Its next second, then one plan for each future</p>
+    <p class="key"><i class="warm"></i>Where others may go; stronger is likelier</p>
+    <p class="key"><i class="red"></i>The risk it is acting on now</p>
+    <p class="small">Simulation with scripted traffic and simulated sensing. The Trained driver uses a network trained on recorded traffic; the others use probabilities set by hand.</p>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

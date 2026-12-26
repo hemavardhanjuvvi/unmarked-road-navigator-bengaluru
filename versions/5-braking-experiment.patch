@@ -1,0 +1,213 @@
+diff --git a/connect/README.md b/connect/README.md
+index 7ef88a9..5fa69eb 100644
+--- a/connect/README.md
++++ b/connect/README.md
+@@ -176,6 +176,17 @@ So it now turns the right way, but in about 70% of the moments not closely enoug
+ expected to follow the bend of the planned turn, so it can seem to come into the way. Steering the way around standing vehicles was tried
+ and did not help. A real fix means predicting others along their own road.
+ 
++**An attempt at this (`turn.mjs`).** During our turn, moving vehicles are expected to go on the way they are going, with a one in five
++chance that they take the same bend. On clips already used it helped a little. On six fresh clips (m, 228 moments with a way through the turn) it did not:
++
++| | Used clips, before | after | m, fresh, before | after |
++|---|---|---|---|---|
++| Hard braking planned | 22.5% | 19.5% | 37.7% | 38.2% |
++| Planned path overlaps where someone really was, within 3 s | 24 of 954 | 23 of 954 | 9 of 228 | 11 of 228 |
++| Error of the likeliest guess for moving vehicles, 3 s | 8.5 m | 8.0 m | 6.0 m | 5.1 m |
++
++The guesses about others got better, but the braking did not, so the wrong bend is not its main cause.
++
+ ## People in pictures
+ 
+ A face on a poster has wall below it, not ground. A detected person is left out only if there was no ground below, down to the person's own
+diff --git a/connect/clips.json b/connect/clips.json
+index 31ed1f2..8c48f57 100644
+--- a/connect/clips.json
++++ b/connect/clips.json
+@@ -196,6 +196,48 @@
+    "start": 377.0,
+    "seconds": 20,
+    "calibrate_from": 832.5
++  },
++  "m1": {
++   "role": "fresh5",
++   "recording": "1653972957447",
++   "start": 336.0,
++   "seconds": 20,
++   "calibrate_from": 740.5
++  },
++  "m2": {
++   "role": "fresh5",
++   "recording": "1654006195191",
++   "start": 759.5,
++   "seconds": 20,
++   "calibrate_from": 79.5
++  },
++  "m3": {
++   "role": "fresh5",
++   "recording": "1654007317545",
++   "start": 380.5,
++   "seconds": 20,
++   "calibrate_from": 468.5
++  },
++  "m4": {
++   "role": "fresh5",
++   "recording": "1654493684259",
++   "start": 387.0,
++   "seconds": 20,
++   "calibrate_from": 782.0
++  },
++  "m5": {
++   "role": "fresh5",
++   "recording": "1654507149598",
++   "start": 513.0,
++   "seconds": 20,
++   "calibrate_from": 832.5
++  },
++  "m6": {
++   "role": "fresh5",
++   "recording": "1658384924059",
++   "start": 915.0,
++   "seconds": 20,
++   "calibrate_from": 80.0
+   }
+  }
+ }
+\ No newline at end of file
+diff --git a/connect/draw.py b/connect/draw.py
+index 2c160e9..8dc8ac3 100644
+--- a/connect/draw.py
++++ b/connect/draw.py
+@@ -19,7 +19,7 @@ COLOUR = {"auto": (0, 225, 255), "bike": (255, 200, 0), "pedestrian": (90, 90, 2
+ PATH, OTHER, EDGE = (120, 255, 60), (200, 160, 255), (0, 170, 255)
+ WORDS = {"auto": "auto", "bike": "two-wheeler", "pedestrian": "person", "cow": "animal", "cycle": "cycle", "hidden": "parked vehicle"}
+ ACTION = {"wait": "WAIT", "brake": "BRAKE", "slow": "SLOW DOWN", "left": "MOVE LEFT", "right": "MOVE RIGHT", "go": "GO"}
+-MAY = {"hold": "hold its line", "inward": "drift inwards", "outward": "pull to its edge", "brake": "stop suddenly", "cross": "cross",
++MAY = {"hold": "hold its line", "inward": "drift inwards", "outward": "pull to its edge", "brake": "stop suddenly", "turn": "take the same turn", "cross": "cross",
+        "along": "stay at the edge", "left": "wander left", "right": "wander right", "stay": "stay put", "still": "stay put",
+        "steps": "hide someone", "nobody": "hide nobody"}
+ 
+diff --git a/connect/drive.mjs b/connect/drive.mjs
+index 79b1514..7f6292d 100644
+--- a/connect/drive.mjs
++++ b/connect/drive.mjs
+@@ -7,6 +7,7 @@ import { Guide } from '../src/perception.js';
+ import { predict } from '../src/predict.js';
+ import { Planner } from '../src/planner.js';
+ import { wrapAngle } from '../src/util.js';
++import { predictInTurn } from './turn.mjs';
+ import { LearnedPredictor } from '../model/learned.js';
+ 
+ const here = new URL('./', import.meta.url);
+@@ -38,7 +39,8 @@ function drive(frames, mode) {
+     }
+     const g = guide.fromWorld(f.ego.x, f.ego.y);
+     const me = { s: g.s, d: g.d, v: f.ego.v, headingError: wrapAngle(f.ego.heading - g.heading) };
+-    const guesses = mode === 'learned' ? learned.predict(tracks, guide, me, dt, f.t) : predict(tracks, guide, me, dt, mode);
++    const guesses = mode === 'learned' ? learned.predict(tracks, guide, me, dt, f.t)
++      : f.turn?.way ? predictInTurn(tracks, guide, me, dt, mode) : predict(tracks, guide, me, dt, mode);
+     const plan = planner.plan(me, guide, guesses, CRUISE, dt);
+     const world = (s, d) => { const p = guide.toWorld(s, d); return [round(p.x), round(p.y)]; };
+     const likely = plan.branches.reduce((a, b) => (b.name === 'as expected' ? b : a), plan.branches[0]);
+diff --git a/connect/measure.py b/connect/measure.py
+index d1f7bd2..aa7fc10 100644
+--- a/connect/measure.py
++++ b/connect/measure.py
+@@ -1,6 +1,6 @@
+ """Step 6. Check the results against what can be known without hand labels.
+ 
+-    python measure.py setup|test|fresh|fresh2|fresh3|fresh4 [ending for the name of the results file]
++    python measure.py setup|test|fresh|fresh2|fresh3|fresh4|fresh5 [ending for the name of the results file]
+ 
+ distance    position of road points on the flat map against triangulation from the car's own motion (GPS scale)
+ prediction  where each followed road user was expected to be against where it was later seen
+diff --git a/connect/test/turn.test.mjs b/connect/test/turn.test.mjs
+new file mode 100644
+index 0000000..0831585
+--- /dev/null
++++ b/connect/test/turn.test.mjs
+@@ -0,0 +1,31 @@
++// node --test connect/test/turn.test.mjs
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import { Guide } from '../../src/perception.js';
++import { predict } from '../../src/predict.js';
++import { predictInTurn } from '../turn.mjs';
++
++// Our way: 10 m straight on (x), then a left turn of radius 8 m, then on along y.
++const way = [];
++for (let x = -10; x < 10; x += 1.25) way.push([x, 0, 0]);
++for (let a = 0; a < Math.PI / 2; a += 0.15) way.push([10 + 8 * Math.sin(a), 8 - 8 * Math.cos(a), a]);
++for (let y = 8; y < 40; y += 1.25) way.push([18, y, Math.PI / 2]);
++const edge = (o) => way.map(([x, y, a]) => ({ x: x - o * Math.sin(a), y: y + o * Math.cos(a) }));
++const guide = new Guide(edge(2.5), edge(-2.5)), me = { s: 10, d: 0, v: 4, headingError: 0 };
++const user = (kind, x, y, vx, vy) => ({ id: 1, kind, x, y, vx, vy, L: 4, W: 1.7, heading: Math.atan2(vy, vx), fresh: true });
++const after = (p, k) => guide.toWorld(p.path[2 * k], p.path[2 * k + 1]);
++
++test('a car going straight on is not expected to take our turn', () => {
++  const [p] = predictInTurn([user('car', 6, 0, 5, 0)], guide, me, 0.2, 'foresight');
++  const there = after(p.guesses[0], 8);                       // 2.4 s on: 12 m further
++  assert.ok(Math.hypot(there.x - 18, there.y) < 1.5, JSON.stringify(there));
++  assert.ok(Math.abs(p.guesses.reduce((t, g) => t + g.p, 0) - 1) < 1e-9);
++  const follows = p.guesses.find((g) => g.name === 'turn');   // but it might
++  assert.ok(follows.p > 0.1 && after(follows, 12).y > 4);
++});
++
++test('people and standing vehicles are predicted as before', () => {
++  for (const track of [user('pedestrian', 12, 3, 0.3, -1), user('car', 16, 6, 0, 0)]) {
++    assert.deepEqual(predictInTurn([{ ...track }], guide, me, 0.2, 'foresight'), predict([{ ...track }], guide, me, 0.2, 'foresight'));
++  }
++});
+diff --git a/connect/turn.mjs b/connect/turn.mjs
+new file mode 100644
+index 0000000..fd30c33
+--- /dev/null
++++ b/connect/turn.mjs
+@@ -0,0 +1,47 @@
++// Predicting others while our own planned way bends into a side road. Used by drive.mjs.
++import { Guide } from '../src/perception.js';
++import { predict } from '../src/predict.js';
++import { VEHICLES } from '../src/agents.js';
++
++const TURNS_TOO = 0.2;                             // chance that a vehicle follows the same bend as we do
++
++/** A prediction made along one guide, written in the coordinates of another. */
++function onto(p, from, to) {
++  const here = from.toWorld(p.m.s, p.m.d), f = to.fromWorld(here.x, here.y), { track } = p;
++  const c = Math.cos(f.heading), n = Math.sin(f.heading);
++  const sin = Math.abs(Math.sin(track.heading - f.heading)), cos = Math.abs(Math.cos(track.heading - f.heading));
++  const m = { ...p.m, s: f.s, d: f.d, vs: track.vx * c + track.vy * n, vd: -track.vx * n + track.vy * c,
++    L: track.L * cos + track.W * sin, W: track.W * cos + track.L * sin };
++  const guesses = p.guesses.map((g) => {
++    const path = new Float64Array(g.path.length);
++    for (let i = 0; i < path.length; i += 2) {
++      const w = from.toWorld(g.path[i], g.path[i + 1]), q = to.fromWorld(w.x, w.y);
++      path[i] = q.s; path[i + 1] = q.d;
++    }
++    return { ...g, path };
++  });
++  return { ...p, m, guesses };
++}
++
++/** A straight strip of road along the way a vehicle is moving. */
++function ownWay(track) {
++  const v = Math.hypot(track.vx, track.vy), c = track.vx / v, n = track.vy / v, half = 3.5;
++  const edge = (side) => Array.from({ length: 41 }, (_, i) => ({ x: track.x + (i * 2.5 - 20) * c - side * half * n, y: track.y + (i * 2.5 - 20) * n + side * half * c }));
++  return new Guide(edge(1), edge(-1));
++}
++
++/**
++ * In a turn our guide bends into the side road, but others have not been told to turn. Moving vehicles are expected
++ * to go on the way they are going, with a smaller chance that they follow the same bend. People are left as they were.
++ */
++export function predictInTurn(tracks, guide, me, dt, mode) {
++  return tracks.flatMap((track) => {
++    if (!VEHICLES.has(track.kind) || Math.hypot(track.vx, track.vy) < 1) return predict([track], guide, me, dt, mode);
++    const bend = predict([{ ...track }], guide, me, dt, 'reactive')[0].guesses[0], way = ownWay(track);
++    const p = onto(predict([track], way, me, dt, mode)[0], way, guide);
++    if (mode === 'reactive') return p;
++    p.guesses = [...p.guesses.map((g) => ({ ...g, p: g.p * (1 - TURNS_TOO) })), { ...bend, name: 'turn', p: TURNS_TOO }];
++    p.guesses.sort((x, y) => y.p - x.p);
++    return p;
++  });
++}
